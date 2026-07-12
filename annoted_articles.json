@@ -1,0 +1,3253 @@
+[
+  {
+    "article_id": 1,
+    "annotations": [
+      {
+        "target_entity": "ராமகிருஷ்ண சாய்",
+        "opinion_by_target_entity": "காதலி ெசன்ற இடத்துக்ேக தானும் ெசல்வது என. முடிவு ெசய்தார்",
+        "opinion_on_target_entity": "அஞ்சலியுடன் காதலில் இருந்தார் பின்னர் அவைர. மறக்க முடியாமல் தவித்ததாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அஞ்சலி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ராமகிருஷ்ண சாயுடன் காதலில் இருந்ததாகவும். மனேவதைனயால் தற்ெகாைல ெசய்துெகாண்டதாகவும் ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அஞ்சலியின் ெபற்ேறார்",
+        "opinion_by_target_entity": ". அஞ்சலிைய அவரது காதல் குறித்து கண்டித்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "வாசுேதவன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ராமகிருஷ்ண சாய் தூக்குப்ேபாட்டு தற்ெகாைல. ெசய்துெகாண்டைத முதலில் உறுதிப்படுத்தியவர் என ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "குமாரேதவன்",
+        "opinion_by_target_entity": "ராமகிருஷ்ண சாயின் ேமாட்டார் ைசக்கிைள பார்த்து. தகவல் ெதரிவித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 2,
+    "annotations": [
+      {
+        "target_entity": "பிரகதீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி பக்தர்கள் அதிக. அளவில் குவிந்தனர்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பக்தர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி பிரகதீஸ்வரர். ேகாவிலில் அதிக அளவில் குவிந்தனர்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 3,
+    "annotations": [
+      {
+        "target_entity": "தில்ைலகுமார்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "புத்தாண்டு விற்பைனக்காக பட்டாசுகைள வட்ீ டில் ைவத்திருந்தேபாது ஏற்பட்ட ெவடி விபத்தில் உயிரிழந்ததாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ேதன்ெமாழி",
+        "opinion_by_target_entity": "பட்டாசு ெவடித்ததில் உயிர் தப்பிய சிறுமி. சஞ்சனாைவ தனது பாதுகாப்பில் வளர்த்துக் ெகாள்வதாக கூறினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சஞ்சனா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பட்டாசு ெவடி விபத்தில் உயிர் தப்பிய சிறுமி என. ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ேமாகனூர் தாசில்தார் ஜானகி",
+        "opinion_by_target_entity": "தில்ைலகுமாரின் வட்ீ டில் உள்ள ெபாருட்கைள. அதிகாரிகளுடன் ேசர்ந்து பார்ைவயிட்டு ஆய்வு ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "-, ேமாகனூர் ேபாலீஸ் சப் இன்ஸ்ெபக்டர் துர்க்ைகசாமி",
+        "opinion_by_target_entity": "வட்ீ டில் உள்ள ெபாருட்கைள பார்ைவயிட்டு ஆய்வு,, ெசய்யும் பணியில் பங்ேகற்று உறவினர்களிடம் விசாரைண நடத்தினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "வருவாய் ஆய்வாளர் மலர்விழி",
+        "opinion_by_target_entity": "வட்ீ டில் உள்ள ெபாருட்கைள அதிகாரிகளுடன். ேசர்ந்து பார்ைவயிட்டு ஆய்வு ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபாலீசார்",
+        "opinion_by_target_entity": ". உறவினர்களிடம் விசாரைண நடத்தினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "வருவாய் துைறயினர்",
+        "opinion_by_target_entity": "தில்ைலகுமாரின் வட்ீ டில் உள்ள ெபாருட்கைள. பார்ைவயிட்டு ஆய்வு ெசய்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "உறவினர்கள்",
+        "opinion_by_target_entity": "வட்ீ டுக்குள் இருக்கும் ெபாருட்கைள பார்க்க. ேவண்டும் என ேகாரிக்ைக ைவத்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேமாகனூைர ேசர்ந்த வாலிபர்கள்",
+        "opinion_by_target_entity": "ெவடி விபத்து காரணமாக புத்தாண்டு. ெகாண்டாட்டத்தில் ஈடுபடவில்ைல",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேமாகனூர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவடி விபத்து காரணமாக புத்தாண்டு ெகாண்டாட்டம். இன்றி ேசாகமான சூழலில் காணப்பட்டதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 4,
+    "annotations": [
+      {
+        "target_entity": "விவசாயிகள்",
+        "opinion_by_target_entity": "சுக்கானாற்றில் பாசனத்துக்கு தைடயாக பரவி கிடக்கும் ஆகாயத்தாமைர ெசடிகைள விைரவில் அகற்ற ேவண்டும் என. ேகாரிக்ைக விடுத்துள்ளனர்",
+        "opinion_on_target_entity": "கழிவுநீர் கலப்பு மற்றும் ஆகாயத்தாமைர பரவலால். விவசாயிகள் ெபரிதும் அவதிப்பட்டு வருவதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சுக்கானாறு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "கழிவுநீர் கலப்பால் பாசன ஆறு சாக்கைட ஆறாக, மாறி தண்ணர்ீ மாசைடந்து பாசனத்திற்கு தைடயாக ஆகாயத்தாமைர பரவி. கிடப்பதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ஆகாயத்தாமைர ெசடிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆற்றில் முழுைமயாக படர்ந்து கிடப்பதால். பாசனத்திற்கு தைட ஏற்படுத்தி விவசாயிகளுக்கு சிரமத்ைத உருவாக்குகின்றன",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "கழிவுநீர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சுக்கானாற்றில் கலந்து தண்ணைீ ர மாசுபடுத்தி. பயிர்கள் பாதிக்கப்படுவதற்கும் பாசன பிரச்சிைனக்கும் காரணமாக உள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 5,
+    "annotations": [
+      {
+        "target_entity": "பிரம்மபுரீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ ;. நைடெபற்றது திரளான பக்தர்கள் சாமி தரிசனம் ெசய்தனர்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "மதனேகாபால சுவாமி ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி அதிகாைல நைட. திறக்கப்பட்டு சிறப்பு பூைஜ நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பாலமுருகன் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "சவுபாக்கிய விநாயகர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அய்யப்ப சுவாமி ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பஞ்சநந்தீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "விருத்தாசல ஈஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "வாலீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "குற்றம் ெபாறுத்தவர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "மதுரகாளியம்மன் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி நைட திறக்கப்பட்டு ; சிறப்பு அபிேஷகங்கள் மற்றும் உச்சிகால பூைஜ நைடெபற்றது திரளான. பக்தர்கள் தரிசனம் ெசய்தனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "தண்டாயுதபாணி ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ஏகாம்பேரசுவரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". புத்தாண்ைடெயாட்டி சிறப்பு பூைஜ நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "வழித்துைண ஆஞ்சேநயர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "புத்தாண்ைடெயாட்டி அபிேஷகம் வைடமாைல. அணிவித்தல் மற்றும் தீபாராதைன நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பக்தர்கள்",
+        "opinion_by_target_entity": ". திரளாக கலந்து ெகாண்டு சாமி தரிசனம் ெசய்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 6,
+    "annotations": [
+      {
+        "target_entity": "நீலப்பன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "- கணவன் மைனவி இைடேய ஏற்பட்ட தகராறுக்கு பின்னர் வட்ீ டில் தூக்குப்ேபாட்டு தற்ெகாைல ெசய்து ெகாண்டதாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பார்வதி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "கணவருடன் ஏற்பட்ட தகராறால் மகள் வட்ீ டில் ; தங்கியிருந்தார் பின்னர் வட்ீ டிற்கு வந்தேபாது நீலப்பன் தூக்கில். ெதாங்கியிருப்பைத கண்டறிந்தார்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பாலமுருகன்",
+        "opinion_by_target_entity": "நீலப்பனின் மரணம் குறித்து சுசீந்திரம் ேபாலீஸ். நிைலயத்தில் புகார் ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "-, ேபாலீஸ் சப் இன்ஸ்ெபக்டர் முத்துசாமி",
+        "opinion_by_target_entity": ". புகாரின் ேபரில் வழக்குப்பதிவு ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "இன்ஸ்ெபக்டர் சாயிெலட்சுமி",
+        "opinion_by_target_entity": ". வழக்கு ெதாடர்பாக விசாரைண நடத்தி வருகிறார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சுசீந்திரம் ேபாலீஸ்",
+        "opinion_by_target_entity": "புகாரின் அடிப்பைடயில் வழக்குப்பதிவு ெசய்து. விசாரைணைய ெதாடங்கினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 7,
+    "annotations": [
+      {
+        "target_entity": "ெபாதுமக்கள்",
+        "opinion_by_target_entity": "ஆங்கில புத்தாண்ைட ெகாண்டாடும் விதமாக வட்ீ டில் ; அைசவ உணைவ சைமத்து சாப்பிட்டனர் அதிகாைல முதேல இைறச்சி வாங்க. கைடகளுக்கு திரண்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "இைறச்சி கைடகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி அதிகாைல முதேல. ெபாதுமக்கள் கூட்டம் அைலேமாதியது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மது விற்பைன",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி மது விற்பைன. படுேஜாராக நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 8,
+    "annotations": [
+      {
+        "target_entity": "வாகன ஓட்டிகள்",
+        "opinion_by_target_entity": "ேதசிய ெநடுஞ்சாைலத்துைற அதிகாரிகள் வாகனங்கைள மாற்றுப்பாைதயான தளவாபாைளயம் வழியாக ெசல்ல நடவடிக்ைக எடுத்து ேபாக்குவரத்து ெநரிசைல தவிர்க்க ேவண்டும் என. ேகாரிக்ைக விடுத்தனர்",
+        "opinion_on_target_entity": "ேபாக்குவரத்து ெநரிசலால் நீண்ட ேநரம் காத்திருக்க. ேவண்டிய நிைல ஏற்பட்டுள்ளதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேதசிய ெநடுஞ்சாைலத்துைற அதிகாரிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேபாக்குவரத்து ெநரிசைல தவிர்க்க மாற்றுப்பாைத. ஏற்பாடு ெசய்ய ேவண்டும் என வாகன ஓட்டிகள் ேகாரிக்ைக விடுத்துள்ளனர்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெபாதுமக்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேபாக்குவரத்து ெநரிசல் காரணமாக தாங்கள் ெசல்ல ேவண்டிய இடத்திற்கு குறிப்பிட்ட ேநரத்தில் ெசல்ல முடியாமல் மணிக்கணக்கில். காத்திருக்க ேவண்டிய சூழல் ஏற்பட்டதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சாைல சீரைமப்பு பணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சாைல சீரைமப்பு பணியின் காரணமாக வாகனங்கள் மாற்றுப்பாைதயில் இயக்கப்பட்டு கடும் ேபாக்குவரத்து ெநரிசல் ஏற்பட்டதாக. ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேபாக்குவரத்து",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஒேர பாைதயில் இருவழி வாகனங்கள் இயக்கப்பட்டதால் ெநரிசல் மற்றும் விபத்து அபாயம் ஏற்பட்டதாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 9,
+    "annotations": [
+      {
+        "target_entity": "ேதசிய முட்ைட ஒருங்கிைணப்பு குழு",
+        "opinion_by_target_entity": "5 முட்ைடயின் ெகாள்முதல் விைலைய காசுகள். உயர்த்த முடிவு ெசய்தது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "பண்ைணயாளர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "555 முட்ைட ெகாள்முதல் விைல காசுகளாக உயர்ந்து. புதிய உச்சத்ைத ெதாட்டதால் மகிழ்ச்சி அைடந்துள்ளனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "தமிழ்நாடு ேகாழிப்பண்ைணயாளர்கள் சங்க ெசயலாளர், சுந்தர்ராஜன்",
+        "opinion_by_target_entity": "ெவளிநாடுகளுக்கு முட்ைட ஏற்றுமதி அதிகரித்தது, கிறிஸ்துமஸ் மற்றும் புத்தாண்ைடெயாட்டி விற்பைன அதிகரித்தது, வடமாநிலங்களில் ேதைவ உயர்ந்தது ெபாதுமக்களின் நுகர்வு மற்றும் தீவன. விைல உயர்ேவ முட்ைட விைல உயர்வுக்கான காரணங்கள் என கூறினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "முட்ைட ெகாள்முதல் விைல",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "555 காசுகளாக உயர்ந்து புதிய உச்சத்ைத ெதாட்டதாக. ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "முட்ைட ஏற்றுமதி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவளிநாடுகளுக்கு குறிப்பாக மேலசியாவுக்கு. முட்ைட ஏற்றுமதி அதிகரித்து வருவதாக கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெபாதுமக்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "முட்ைடயின் நுகர்வு அதிகரித்துள்ளதாக ெசய்தி. குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 10,
+    "annotations": [
+      {
+        "target_entity": "ேகாவிந்தராஜ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அரசு பஸ் ேமாதி படுகாயமைடந்து. மருத்துவமைனயில் சிகிச்ைச ெபற்று வருவதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெபான்னம்பலம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அவர் ஓட்டி வந்த அரசு பஸ் எதிர்பாராதவிதமாக. ேகாவிந்தராஜின் ேமாட்டார் ைசக்கிள் மீது ேமாதியதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெஜயா",
+        "opinion_by_target_entity": ". விபத்து ெதாடர்பாக ேபாலீசில் புகார் அளித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேதாைகமைல ேபாலீஸ் இன்ஸ்ெபக்டர் ராஜ்குமார்",
+        "opinion_by_target_entity": "புகாரின் ேபரில் வழக்குப்பதிந்து விசாரைண நடத்தி. வருகிறார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "அரசு பஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேமாட்டார் ைசக்கிள் மீது ேமாதியதால் விபத்து. ஏற்பட்டதாக ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 11,
+    "annotations": [
+      {
+        "target_entity": "ேவலாயுதம்பாைளயம் கால்நைட மருத்துவமைன",
+        "opinion_by_target_entity": "புகழூர் ெசம்படபாைளயம் பகுதியில். கால்நைடகளுக்கான ெபரியம்ைம தடுப்பூசி முகாைம நடத்தியது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "கால்நைட மருத்துவர் கண்ணன்",
+        "opinion_by_target_entity": "மருத்துவக்குழுவினருடன் கால்நைடகளுக்கு. ெபரியம்ைம தடுப்பூசி ெசலுத்தினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "மருத்துவக்குழுவினர்",
+        "opinion_by_target_entity": "கால்நைடகளுக்கு ெபரியம்ைம தடுப்பூசி. ெசலுத்தினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "விவசாயிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "கால்நைடகைள தாக்கும் ேநாய்கள் மற்றும். புரதச்சத்து நிைறந்த பசுந்தீவன உற்பத்தி குறித்து விழிப்புணர்வு வழங்கப்பட்டது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மாவத்தூர் ஊராட்சி மன்ற தைலவர் கீதா ெசந்தில் ேமாகன்",
+        "opinion_by_target_entity": "கால்நைடகளுக்கான சிறப்பு முகாமிற்கு தைலைம. தாங்கினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "கால்நைட உதவி மருத்துவர் பிேரம்குமார்",
+        "opinion_by_target_entity": "மருத்துவர்களுடன் கால்நைடகளுக்கு சிறப்பு சிகிச்ைச. அளித்து பல்ேவறு ஆேலாசைனகைள வழங்கினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "மருத்துவர்கள்",
+        "opinion_by_target_entity": "கால்நைடகளுக்கு சிறப்பு சிகிச்ைச அளித்து பல்ேவறு. ஆேலாசைனகைள வழங்கினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சிறந்த கன்றுகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சிறந்த கன்றுகள் ேதர்வு ெசய்யப்பட்டு பரிசுகள். வழங்கப்பட்டன",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "கால்நைட வளர்ப்பில் சிறந்த பராமரிப்பு ேமலாண்ைம விருது, ெபற்றவர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3 சிறந்த பராமரிப்பு ேமலாண்ைமக்காக ேபருக்கு. விருதுகள் வழங்கப்பட்டன",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 12,
+    "annotations": [
+      {
+        "target_entity": "சிறுவர்கள்",
+        "opinion_by_target_entity": "பட்டாசு ெவடித்தும் ேகக் ெவட்டியும் புத்தாண்ைட. உற்சாகமாக ெகாண்டாடினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "இைளஞர்கள்",
+        "opinion_by_target_entity": "பட்டாசு ெவடித்தும் ேகக் ெவட்டியும் ஒருவருக்ெகாருவர் வாழ்த்துக்கைள பகிர்ந்து ெகாண்டு புத்தாண்ைட. ெகாண்டாடினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெபண்கள்",
+        "opinion_by_target_entity": "புத்தாண்ைட வரேவற்கும் விதமாக தங்களது. வடுீ களில் வண்ண வண்ண ேகாலங்கைள ேபாட்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சமூக வைலத்தள பயனர்கள்",
+        "opinion_by_target_entity": "-,, வாட்ஸ் அப் ேபஸ்புக் இன்ஸ்டாகிராம் டிவிட்டர் மற்றும் ெடலகிராம் ேபான்ற சமூக வைலத்தளங்களில் புத்தாண்டு. வாழ்த்துக்கைள நண்பர்களுடன் பகிர்ந்து ெகாண்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேகளிக்ைக விடுதிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆட்டம் பாட்டம் மற்றும் ெகாண்டாட்டத்துடன். புத்தாண்டு வரேவற்கப்பட்டது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 13,
+    "annotations": [
+      {
+        "target_entity": "அமராவதி அைண",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "89.51, 356 அைணயின் நீர்மட்டம் அடி அைணக்கு கன, 225 4003 அடி தண்ணர்ீ வரத்து ஆற்றுக்கு கன அடி தண்ணர்ீ திறப்பு மற்றும். மில்லியன் கன அடி நீர் இருப்பு உள்ளதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 14,
+    "annotations": [
+      {
+        "target_entity": "சாத்தனூர் காளகஸ்தீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. அபிேஷகம் மற்றும் தீபாராதைன நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ருத்ரேகாடீஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அச்சம் தீர்த்த விநாயகர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "மழுப்ெபருத்த விநாயகர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அழகு மாரியம்மன் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அங்காள பரேமஸ்வரி ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "கலிதீர்த்த ராஜவிநாயகர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அருணாச்சேலஸ்வரர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு. நைடெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 15,
+    "annotations": [
+      {
+        "target_entity": "முருேகசன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மாடு விற்றதில் ஏற்பட்ட பணம் ெகாடுக்கல் வாங்கல் பிரச்சிைனயால் மனமுைடந்து தூக்குப்ேபாட்டு தற்ெகாைல ெசய்து ெகாண்டதாக. ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "முருேகசன் உறவினர்கள்",
+        "opinion_by_target_entity": "முருேகசன் சாவில் சந்ேதகம் இருப்பதாக கீரனூர். ேபாலீஸ் நிைலயத்தில் புகார் ெகாடுத்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபாலீசார்",
+        "opinion_by_target_entity": "சம்பவ இடத்திற்கு விைரந்து வந்து முருேகசன் உடைல ைகப்பற்றி பிேரத பரிேசாதைனக்காக அரசு மருத்துவமைனக்கு அனுப்பி,, ைவத்து வழக்குப்பதிவு ெசய்து விசாரைண நடத்தி வருகின்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "கீரனூர் ேபாலீஸ்",
+        "opinion_by_target_entity": "புகாரின் அடிப்பைடயில் வழக்குப்பதிவு ெசய்து. விசாரைண நடத்தி வருகின்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 16,
+    "annotations": [
+      {
+        "target_entity": "மின்வாரிய உதவி ெசயற்ெபாறியாளர் கண்ணன்",
+        "opinion_by_target_entity": "புதுக்ேகாட்ைட சிப்காட் துைண மின் நிைலயத்தில் 9 4 மாதாந்திர பராமரிப்பு பணிகள் காரணமாக நாைள காைல மணி முதல் மாைல மணி வைர குறிப்பிட்ட பகுதிகளில் மின் விநிேயாகம் இருக்காது என்று. ெதரிவித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "புதுக்ேகாட்ைட சிப்காட் துைண மின் நிைலயம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மாதாந்திர பராமரிப்பு பணிகள் நைடெபற உள்ளதால். மின் விநிேயாகம் தற்காலிகமாக நிறுத்தப்படுவதாக அறிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 17,
+    "annotations": [
+      {
+        "target_entity": "பள்ளி மாணவர்கள்",
+        "opinion_by_target_entity": "அைரயாண்டு விடுமுைற முடிவைடந்ததால் ெசாந்த. கிராமங்களில் இருந்து தங்களது கல்வி நிறுவனங்களுக்கு திரும்பினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "கல்லூரி மாணவர்கள்",
+        "opinion_by_target_entity": "விடுமுைற முடிந்ததால் தங்களது கல்வி. நிறுவனங்களுக்கு திரும்பினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ஆசிரியர்கள்",
+        "opinion_by_target_entity": "விடுமுைறக்காக ெசாந்த ஊர்களுக்கு ெசன்று பின்னர். பள்ளிகள் திறக்கப்படவுள்ளதால் கல்வி நிறுவனங்களுக்கு திரும்பினர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "அரசு ஊழியர்கள்",
+        "opinion_by_target_entity": "கிறிஸ்துமஸ் மற்றும் புத்தாண்டு. விடுமுைறையெயாட்டி ெசாந்த கிராமங்களுக்கு ெசன்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "பஸ் நிைலயங்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பள்ளி கல்லூரிகள் திறக்கப்படவுள்ளதால். ெபாதுமக்கள் கூட்டம் அைலேமாதியது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "நாமக்கல் பஸ் நிைலயம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "வழக்கத்ைத விட ெபாதுமக்கள் கூட்டம் அதிகமாக. இருந்ததாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 18,
+    "annotations": [
+      {
+        "target_entity": "அனுராதா",
+        "opinion_by_target_entity": ".5,1 ரூ ேகாடி ெகாடுக்க முடியாது என்றும் ரூ லட்சம்.. தருவதாகவும் கூறி ஏ டி எம் மூலம் பணத்ைத எடுத்து கடத்தல்காரர்களிடம்., வழங்கினார் பின்னர் சூளகிரி ேபாலீசில் புகார் அளித்தார்",
+        "opinion_on_target_entity": "7 ேபர் ெகாண்ட கும்பலால் கடத்தப்பட்டு பணம் ேகட்டு. மிரட்டப்பட்டதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பிரபு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அனுராதாவுடன் ேசர்ந்து கடத்தப்பட்டு பின்னர். விடுவிக்கப்பட்டதாக ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ரவிச்சந்திரன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அனுராதாவுடன் ேசர்ந்து கடத்தப்பட்டு பின்னர். விடுவிக்கப்பட்டதாக ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "7, ேபர் ெகாண்ட கடத்தல் கும்பல்",
+        "opinion_by_target_entity": "அனுராதா பிரபு மற்றும் ரவிச்சந்திரைன காரில்.5 ;.1 கடத்திச் ெசன்று ரூ ேகாடி ேகட்டனர் பின்னர் ரூ லட்சம் ெபற்றுக்ெகாண்டு. அவர்கைள விடுவித்தனர்",
+        "opinion_on_target_entity": "3, ேபைர கடத்தி பணம் பறித்ததாகவும் ேபாலீசார். அவர்கைள ேதடி வருவதாகவும் ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "சூளகிரி ேபாலீசார்",
+        "opinion_by_target_entity": "புகாரின் ேபரில் வழக்குப்பதிவு ெசய்து விசாரைண, 7. நடத்தி ேபைர வைலவசீ ி ேதடி வருகின்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 19,
+    "annotations": [
+      {
+        "target_entity": "முருகன்",
+        "opinion_by_target_entity": "ஓட்டலில் நைடெபற்ற திருட்டு குறித்து பூதப்பாண்டி. ேபாலீசில் புகார் ெசய்தார்",
+        "opinion_on_target_entity": ".50 அவரது ஓட்டலின் பூட்ைட உைடத்து ரூ ஆயிரம். திருடப்பட்டதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "மர்ம நபர்",
+        "opinion_by_target_entity": ".50 ஓட்டலின் பூட்ைட உைடத்து ரூ ஆயிரம், 4 திருடியதுடன் கைடயில் இருந்த ேகாழி முட்ைடகைளயும் உைடத்து. குடித்துள்ளார்",
+        "opinion_on_target_entity": "திருட்டில் ஈடுபட்டதாகவும் ேபாலீசார் அவைர. குறித்து விசாரைண நடத்தி வருவதாகவும் ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பூதப்பாண்டி ேபாலீசார்",
+        "opinion_by_target_entity": "புகாரின் ேபரில் வழக்குப்பதிவு ெசய்து விசாரைண. நடத்தி வருகின்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 20,
+    "annotations": [
+      {
+        "target_entity": "ெசங்கரும்புகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெபாங்கல் பண்டிைகைய முன்னிட்டு அறுவைடக்கு. தயாராக உள்ளதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "விவசாயிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "- ெபரம்பலூர் துைறயூர் சாைலயில் களரம்பட்டியில் சாகுபடி ெசய்யப்பட்ட ெசங்கரும்புகள் அறுவைடக்கு தயாராக உள்ளதாக ெசய்தி. குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 21,
+    "annotations": [
+      {
+        "target_entity": "புனித அந்ேதாணியார் ஆலயம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு வழிபாடு ;. மற்றும் சிறப்பு திருப்பலி நைடெபற்றது திரளான பக்தர்கள் கலந்து ெகாண்டனர்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "பக்தர்கள்",
+        "opinion_by_target_entity": "ேநாய் தீரவும் நிைனத்த காரியங்கள் ெவற்றி ெபறவும், அங்கப்பிரதட்சணம் ெசய்து முட்டிப்ேபாட்டு ெமழுகுவர்த்தி மற்றும் தீச்சட்டி. ஏந்தி பிரார்த்தைன ெசய்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 22,
+    "annotations": [
+      {
+        "target_entity": "நாமக்கல் ஆஞ்சேநயர் ேகாவில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆங்கில புத்தாண்ைடெயாட்டி சிறப்பு அபிேஷகம் 1,008 ; வைடமாைல சாத்துதல் மற்றும் தங்ககவச அலங்காரம் நைடெபற்றது. திரளான பக்தர்கள் தரிசனம் ெசய்தனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஆஞ்சேநயர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 சுமார் டன் பூக்களால் சிறப்பு அபிேஷகம். ெசய்யப்பட்டு தங்ககவச அலங்காரத்தில் பக்தர்களுக்கு அருள்பாலித்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "பட்டாச்சாரியர்கள்",
+        "opinion_by_target_entity": "எண்ெணய் பால் தயிர் சந்தனம் மஞ்சள் உள்ளிட்ட, 2 ெபாருட்களால் அபிேஷகம் ெசய்து பின்னர் சுமார் டன் பூக்களால் சிறப்பு. அபிேஷகம் ெசய்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "பக்தர்கள்",
+        "opinion_by_target_entity": "அதிகாைல முதேல நீண்ட வரிைசயில் காத்திருந்து. ஆஞ்சேநயைர தரிசனம் ெசய்தனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "நாமக்கல் துைண ேபாலீஸ் சூப்பிரண்டு சுேரஷ்",
+        "opinion_by_target_entity": "ேபாலீஸ் பாதுகாப்பு பணிைய தைலைமேயற்று. ஏற்பாடு ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபாலீசார்",
+        "opinion_by_target_entity": "பக்தர்களின் வருைகையெயாட்டி பாதுகாப்பு பணியில். ஈடுபட்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 23,
+    "annotations": [
+      {
+        "target_entity": "ெபாதுமக்கள்",
+        "opinion_by_target_entity": "உயர்மின் ேகாபுர விளக்குகைள ெசயல்பாட்டுக்கு, ெகாண்டு வரவும் ேசதமைடந்த பயணிகள் நிழற்குைடைய சீரைமக்கவும் சாைல, சந்திப்பில் இரும்பு தடுப்புகள் அைமக்கவும் ெரயில் நிைலயத்திற்கு பஸ் வசதி, அதிகரிக்கவும் ஆபத்தான மின்கம்பத்ைத மாற்றவும் சம்பந்தப்பட்ட அதிகாரிகள். நடவடிக்ைக எடுக்க ேவண்டும் என ேகாரிக்ைக விடுத்துள்ளனர்",
+        "opinion_on_target_entity": "ேபாதிய வசதிகள் இல்லாததால் பாதுகாப்பு மற்றும். ேபாக்குவரத்து சிரமங்கைள எதிர்ெகாள்வதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சம்பந்தப்பட்ட அதிகாரிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெபாதுமக்களின் பாதுகாப்பு மற்றும் அடிப்பைட வசதிகள் ெதாடர்பாக விைரந்து நடவடிக்ைக எடுக்க ேவண்டும் என ேகாரிக்ைக. விடுக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மின்சாரத்துைற அதிகாரிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆபத்தான நிைலயில் உள்ள மின்கம்பம் ெதாடர்பாக விைரந்து நடவடிக்ைக எடுக்க ேவண்டும் என ெபாதுமக்கள் ேகாரிக்ைக. விடுத்துள்ளனர்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "உயர்மின் ேகாபுர விளக்கு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 அைமக்கப்பட்டு ஆண்டுகள் ஆகியும் பயன்பாட்டிற்கு, வராமல் இருப்பதாலும் மற்ெறாரு உயர்மின் ேகாபுர விளக்கு ஓராண்டாக எரியாமல் இருப்பதாலும் இரவு ேநரங்களில் விபத்து அபாயம் இருப்பதாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பயணிகள் நிழற்குைட",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "5 கடந்த ஆண்டுகளாக ேசதமைடந்து ஆபத்தான. நிைலயில் இருப்பதால் உயிரிழப்பு அபாயம் இருப்பதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "கவிநாடு கண்மாய் அருேகயுள்ள மூன்று சாைலகள் சந்திப்பு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இரும்பு தடுப்புகள் இல்லாததால் வாகன ஓட்டிகள். குழப்பமைடந்து விபத்துகள் ஏற்படுவதாக ெசய்தி குறிப்பிடுகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "புதுக்ேகாட்ைட ெரயில் நிைலயம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெரயில் நிைலயத்திற்கு பஸ் வசதி குைறவாக, இருப்பதாகவும் ெரயில் ேநரத்திற்கு ஏற்ப அரசு பஸ்கள் இயக்கப்பட ேவண்டும். என்றும் ேகாரிக்ைக விடுக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஆபத்தான மின்கம்பம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சிதிலமைடந்து உயிரிழப்பு ஏற்படும் அபாய. நிைலயில் இருப்பதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 24,
+    "annotations": [
+      {
+        "target_entity": "சுற்றுலா பயணிகள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "படகு சவாரிக்காக பல மணி ேநரம் காத்திருக்க. ேவண்டிய நிைல ஏற்பட்டதால் சிலர் ஏமாற்றத்துடன் திரும்பிச் ெசன்றனர்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேமட்டுச்சாைல மகாெலட்சுமி",
+        "opinion_by_target_entity": "சித்தன்னவாசலில் உணவு வசதி மற்றும். ேபாக்குவரத்து வசதி ஏற்படுத்த ேவண்டும் என ேகாரிக்ைக விடுத்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "காட்டுப்பட்டி ெஜயந்தி",
+        "opinion_by_target_entity": "ேபாதுமான படகுகள் இல்ைல பழுதைடந்த, படகுகளுக்கு பதிலாக புதிய படகுகைள இயக்க ேவண்டும் இைச நீரூற்ைற. திறக்க ேவண்டும் என ேகாரிக்ைக விடுத்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ஜூஹானா",
+        "opinion_by_target_entity": "பூங்காவில் விைளயாட்டு ெபாருட்கள் ேபாதுமான ; அளவில் இல்ைல புதிய விைளயாட்டு உபகரணங்கைள ேசர்த்து பூங்காைவ. ேமம்படுத்த ேவண்டும் என ெதரிவித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "விராலிமைல ேமாகன்",
+        "opinion_by_target_entity": ".. சித்தன்னவாசலில் நடமாடும் ஏ டி எம் மற்றும். டிஜிட்டல் கட்டண வசதிகைள ஏற்படுத்த ேவண்டும் என ேகாரிக்ைக விடுத்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "புதுக்ேகாட்ைட ேதவி",
+        "opinion_by_target_entity": "சுற்றுலா பயணிகள் உணவருந்துவதற்கு தனி உணவு. அைற அைமக்க ேவண்டும் என ேகாரிக்ைக விடுத்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சித்தன்னவாசல் சுற்றுலா தலம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "புத்தாண்ைடெயாட்டி அதிகளவில் சுற்றுலா,, பயணிகள் வந்திருந்தாலும் படகுகள் விைளயாட்டு உபகரணங்கள் உணவு வசதி மற்றும் அடிப்பைட வசதிகள் குைறவாக இருப்பதாக ெசய்தி மற்றும் பயணிகளின். கருத்துகள் ெதரிவிக்கின்றன",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "படகு குளம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "6 2 படகுகள் ேசதமைடந்து படகுகள் மட்டுேம இயக்கப்படுவதால் சுற்றுலா பயணிகள் நீண்ட ேநரம் காத்திருக்க ேவண்டிய. நிைல ஏற்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "விைளயாட்டு பூங்கா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "விைளயாட்டு உபகரணங்கள் உைடந்த நிைலயில். இருப்பதால் சிறுவர்கள் விைளயாட முடியாமல் ஏமாற்றமைடகின்றனர்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 25,
+    "annotations": [
+      {
+        "target_entity": "சீர்காழி வட்டார ேவளாண்ைம உதவி இயக்குனர் ராஜராஜன்",
+        "opinion_by_target_entity": "புைகயான் ேநாய் தாக்குதைல கட்டுப்படுத்த பாத்தி,, நடவு தைழச்சத்ைத பிரித்து இடுதல் கைளகைள அகற்றுதல் எதிர்ப்புத் திறன், ெகாண்ட ரகங்கைள பயிரிடுதல் விளக்குப்ெபாறி மற்றும் மஞ்சள் ஒட்டுப்ெபாறி, அைமத்தல் இயற்ைக விேராதிகைள பாதுகாத்தல் மற்றும் பரிந்துைரக்கப்பட்ட ; பூச்சிக்ெகால்லி மருந்துகைள பயன்படுத்த ேவண்டும் மீைதல் பாரத்தியான் மற்றும் ெசயற்ைக ைபரித்ராய்டு மருந்துகைள தவிர்க்க ேவண்டும் என்று. விளக்கம் அளித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "புைகயான் ேநாய்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சீர்காழி பகுதியில் சம்பா மற்றும் தாளடி ெநற்பயிர்களில் பரவலாக தாக்கி பயிர்களுக்கு ேசதம் ஏற்படுத்துவதாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "சம்பா ெநற்பயிர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "புைகயான் தாக்குதலால் பாதிக்கப்பட்டு மஞ்சள். மற்றும் பழுப்பு நிறமாக மாறும் நிைல ஏற்பட்டுள்ளதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "புைகயான் பூச்சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெநற்பயிர்களின் ேவர்பகுதியில் இருந்து சாற்ைற உறிஞ்சி பயிர்களுக்கு கடுைமயான ேசதத்ைத ஏற்படுத்தும் பூச்சியாக. விவரிக்கப்படுகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 26,
+    "annotations": [
+      {
+        "target_entity": "ஜாம்ெஷட்பூர் அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "1-1 ேகரளா பிளாஸ்டர்ஸ் அணியுடன் என்ற ேகால். கணக்கில் சமநிைல ெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ேகரளா பிளாஸ்டர்ஸ் அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "1-1 ஜாம்ெஷட்பூர் அணியுடன் என்ற ேகால் கணக்கில். சமநிைல ெபற்றது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "சிவரிேயா",
+        "opinion_by_target_entity": "1. ஜாம்ெஷட்பூர் அணிக்காக ேகால் அடித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "டிமிட்ேராஸ்",
+        "opinion_by_target_entity": "1. ேகரளா பிளாஸ்டர்ஸ் அணிக்காக ேகால் அடித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "(. ), இந்தியன் சூப்பர் லீக் ஐ எஸ் எல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "15 சுமார் நாட்கள் ஓய்வுக்கு பிறகு ேபாட்டிகள். மீண்டும் ெதாடங்கியதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 27,
+    "annotations": [
+      {
+        "target_entity": "ேடவிட் வில்லி",
+        "opinion_by_target_entity": "தனிப்பட்ட காரணத்துக்காக லக்ேனா சூப்பர். ெஜயன்ட்ஸ் அணியில் இருந்து விலகினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "லக்ேனா சூப்பர் ெஜயன்ட்ஸ் அணி",
+        "opinion_by_target_entity": "ேடவிட் வில்லி விலகியைதத் ெதாடர்ந்து ேமட்.1 ெஹன்றிைய அவரது அடிப்பைட விைலயான ரூ ேகாடிக்கு ஒப்பந்தம். ெசய்தது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேமட் ெஹன்றி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".1 லக்ேனா சூப்பர் ெஜயன்ட்ஸ் அணியால் ரூ ேகாடிக்கு. ஒப்பந்தம் ெசய்யப்பட்டார்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 28,
+    "annotations": [
+      {
+        "target_entity": "பாபர் அசாம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மீண்டும் பாகிஸ்தான் அணியின் ேகப்டனாக நியமிக்க அவருடன் பாகிஸ்தான் கிரிக்ெகட் வாரியம் ேபச்சுவார்த்ைத நடத்தியுள்ளதாக. தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஷகீன் ஷா அப்ரிடி",
+        "opinion_by_target_entity": "ேகப்டன் பதவியில் இருந்து விலக முடிவு. எடுத்துள்ளதாக தகவல்கள் ெவளியாகியுள்ளன",
+        "opinion_on_target_entity": "அவரது ேகப்டன்ஷிப் ெசயல்பாட்டில் பாகிஸ்தான். கிரிக்ெகட் வாரிய நிர்வாகத்திற்கு திருப்தி இல்ைல என ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஷான் மசூத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அவரது ேகப்டன்ஷிப் ெசயல்பாட்டில் பாகிஸ்தான். கிரிக்ெகட் வாரிய நிர்வாகத்திற்கு திருப்தி இல்ைல என ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "பாகிஸ்தான் கிரிக்ெகட் வாரியம்",
+        "opinion_by_target_entity": "ஷகீன் ஷா அப்ரிடி மற்றும் ஷான் மசூத்தின், ேகப்டன்ஷிப் ெசயல்பாட்டில் திருப்தி இல்லாததால் பாபர் அசாைம மீண்டும். ேகப்டனாக நியமிக்க ேபச்சுவார்த்ைத நடத்தியுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெமாசின் நக்வி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "புதிய தைலவராக ெபாறுப்ேபற்ற அவரது தைலைமயிலான நிர்வாகம் ேகப்டன்ஷிப் மாற்றத்ைத பரிசீலித்து வருவதாக. ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 29,
+    "annotations": [
+      {
+        "target_entity": "லக்ேனா சூப்பர் ெஜயன்ட்ஸ்",
+        "opinion_by_target_entity": ". ேக எல் ராகுைல அதிகமாக விைளயாட ைவத்து, ரிஸ்க் எடுக்க விரும்பாததால் இந்த ேபாட்டிக்கான ேகப்டன்ஷிப் ெபாறுப்ைப. தற்காலிகமாக நிக்ேகாலஸ் பூரானிடம் ஒப்பைடத்தது",
+        "opinion_on_target_entity": "21 பஞ்சாப் கிங்ஸ் அணிைய ரன்கள் வித்தியாசத்தில். வழ்ீ த்தி ெவற்றி ெபற்றதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "., ேக எல் ராகுல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "காயத்திலிருந்து முழுைமயாக, குணமைடந்திருந்தாலும் அவைர பாதுகாக்கும் ேநாக்கில் இந்த ேபாட்டியில் இம்ேபக்ட் வரீ ராக மட்டுேம விைளயாட ைவக்கப்பட்டதாக ெசய்தி. ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "நிக்ேகாலஸ் பூரன்",
+        "opinion_by_target_entity": "இந்த ேபாட்டியில் லக்ேனா அணியின் தற்காலிக. ேகப்டனாக ெசயல்பட்டார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "பஞ்சாப் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "21 லக்ேனா சூப்பர் ெஜயன்ட்ஸ் அணியிடம் ரன்கள். வித்தியாசத்தில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 30,
+    "annotations": [
+      {
+        "target_entity": "இந்திய கிரிக்ெகட் வாரியம்",
+        "opinion_by_target_entity": "20 ஓவர் உலகக்ேகாப்ைப ேபாட்டிக்கான இந்திய அணி, அடுத்த மாதம் கைடசி வாரத்தில் ேதர்வு ெசய்யப்படும் என்றும் வரீ ர்களின்.. ஐ பி எல் ெசயல்பாடு மற்றும் உடல் தகுதியின் அடிப்பைடயில் இறுதி அணி. ேதர்வு ெசய்யப்படும் என்றும் தகவல் ெதரிவித்தது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "இந்திய அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ஓவர் உலகக்ேகாப்ைபக்கான அணி ஏப்ரல் மாத, இறுதியில் ேதர்வு ெசய்யப்பட உள்ளதாகவும் ேதர்வான வரீ ர்கள் கட்டங்களாக. நியூயார்க் ெசன்று பயிற்சியில் ஈடுபடுவார்கள் என்றும் ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "(..), சர்வேதச கிரிக்ெகட் கவுன்சில் ஐ சி சி",
+        "opinion_by_target_entity": "20 ஓவர் உலகக்ேகாப்ைபக்கான வரீ ர்கள் பட்டியைல 1-, 25- சமர்ப்பிக்க ேம ந் ேததி கைடசி நாளாகவும் ேம ந் ேததி வைர அணியில். மாற்றம் ெசய்ய அனுமதி வழங்கப்பட்டுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 31,
+    "annotations": [
+      {
+        "target_entity": "-, சிக்கி ெரட்டி சுமீத் ெரட்டி இைண",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அைரயிறுதியில் இந்ேதாேனசிய ேஜாடியிடம் ேநர். ெசட் கணக்கில் ேதால்வியைடந்து ெதாடரிலிருந்து ெவளிேயறியது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "-, ஹனிங்டியாஸ் ெமண்டரி ரிேனாவ் ரிவால்டி இைண",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "- இந்தியாவின் சிக்கி ெரட்டி சுமீத் ெரட்டி இைணைய. ேநர் ெசட் கணக்கில் வழ்ீ த்தி இறுதிப்ேபாட்டிக்கு முன்ேனறியது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "இந்தியா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இந்த ெதாடரில் இந்தியாவின் சவால் முடிவுக்கு. வந்ததாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 32,
+    "annotations": [
+      {
+        "target_entity": "மயங் யாதவ்",
+        "opinion_by_target_entity": "அறிமுகப் ேபாட்டியில் ஆட்டநாயகன் விருது, ெபறுேவன் என்று எதிர்பார்க்கவில்ைல என்றும் தனது ேவகப்பந்துவச்ீ சில், ஸ்டம்ப்கைள குறிைவத்து பந்துவசீ முயன்றதாகவும் ேவகமான பந்துகைளேய, பயன்படுத்த முடிவு ெசய்ததாகவும் முதல் விக்ெகட் சிறப்பானது என்றும் தனக்கு. சில இலக்குகள் உள்ளன என்றும் கூறினார்",
+        "opinion_on_target_entity": "3 அறிமுகப் ேபாட்டியிேலேய விக்ெகட்டுகள் எடுத்து ஆட்டநாயகன் விருது ெவன்று லக்ேனா அணியின் ெவற்றிக்கு முக்கிய. காரணமாக இருந்ததாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "லக்ேனா சூப்பர் ெஜயன்ட்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "21 பஞ்சாப் கிங்ஸ் அணிைய ரன்கள் வித்தியாசத்தில், வழ்ீ த்தி ெவற்றி ெபற்றதாகவும் மயங் யாதவின் சிறப்பான பந்துவச்ீ சால். ேபாட்டிைய தங்கள் பக்கம் திருப்பியதாகவும் ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பஞ்சாப் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "102 ரன்கள் ெதாடக்க கூட்டணிைய அைமத்த 21 ேபாதிலும் ரன்கள் வித்தியாசத்தில் ேதால்வியைடந்ததாக ெசய்தி. ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஷிகர் தவான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "102 ஜானி ேபர்ஸ்ேடாவுடன் ரன்கள் ெதாடக்க. கூட்டணிைய அைமத்து அணிக்கு நல்ல ெதாடக்கத்ைத வழங்கினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஜானி ேபர்ஸ்ேடா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "102 ஷிகர் தவானுடன் ரன்கள் ெதாடக்க கூட்டணிைய. அைமத்து அணிக்கு நல்ல ெதாடக்கத்ைத வழங்கினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 33,
+    "annotations": [
+      {
+        "target_entity": "சன்ைரசர்ஸ் ஐதராபாத்",
+        "opinion_by_target_entity": "டாஸ் ெவன்ற பிறகு முதலில் ேபட்டிங் ெசய்ய முடிவு 20 8 162. ெசய்து ஓவர்களில் விக்ெகட் இழப்பிற்கு ரன்கள் எடுத்தது",
+        "opinion_on_target_entity": "163 ரன்கள் இலக்ைக நிர்ணயித்ததாக ெசய்தி. விவரிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ேபட் கம்மின்ஸ்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய. தீர்மானித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "அப்துல் சமத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "14 29 அதிரடியாக விைளயாடி பந்துகளில் ரன்கள். எடுத்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேமாஹித் ஷர்மா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3 குஜராத் அணிக்காக சிறப்பாக பந்துவசீ ி. விக்ெகட்டுகைள வழ்ீ த்தினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "குஜராத் ைடட்டன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "163 ரன்கள் என்ற இலக்குடன் இன்னிங்ைஸ. ெதாடங்கியது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 34,
+    "annotations": [
+      {
+        "target_entity": "இலங்ைக அணி",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய ேதர்வு 531. ெசய்து முதல் இன்னிங்சில் ரன்கள் குவித்தது",
+        "opinion_on_target_entity": "531 முதல் இன்னிங்சில் ரன்கள் குவித்து வலுவான. நிைலைய எட்டியதாக ெசய்தி விவரிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "வங்காளேதச அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2- 1 முதல் இன்னிங்சில் வது நாள் முடிவில் விக்ெகட் 55. இழப்பிற்கு ரன்கள் எடுத்திருந்ததாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ஷகிப் அல் ஹசன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3 இலங்ைக அணிக்கு எதிராக விக்ெகட்டுகைள. ைகப்பற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஹசன் ெமஹ்மூத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 இலங்ைக அணிக்கு எதிராக விக்ெகட்டுகைள. ைகப்பற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 35,
+    "annotations": [
+      {
+        "target_entity": "குஜராத் ைடட்டன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "163 19.1 7 ரன்கள் இலக்ைக ஓவர்களில் எட்டி விக்ெகட்டுகள் வித்தியாசத்தில் அபார ெவற்றி ெபற்றதாக ெசய்தி. ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "சன்ைரசர்ஸ் ஐதராபாத்",
+        "opinion_by_target_entity": "20 டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்து 8 162. ஓவர்களில் விக்ெகட் இழப்பிற்கு ரன்கள் எடுத்தது",
+        "opinion_on_target_entity": "7 குஜராத் ைடட்டன்ஸ் அணியிடம் விக்ெகட்டுகள். வித்தியாசத்தில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேபட் கம்மின்ஸ்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய ேதர்வு. ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேமாஹித் ஷர்மா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3 குஜராத் அணிக்காக சிறப்பாக பந்துவசீ ி. விக்ெகட்டுகைள வழ்ீ த்தினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சாய் சுதர்சன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "36 45 பந்துகளில் ரன்கள் எடுத்து குஜராத் அணியின். ெவற்றிக்கு முக்கிய பங்காற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேடவிட் மில்லர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "27 44 பந்துகளில் ரன்கள் எடுத்து குஜராத் அணியின். ெவற்றிக்கு முக்கிய பங்காற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 36,
+    "annotations": [
+      {
+        "target_entity": "ரிஷப் பண்ட்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய ேதர்வு. ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "டாஸ் ெவன்றைத ெதாடர்ந்து முதலில் ேபட்டிங். ெசய்ய உள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "13- ெடல்லி ேகப்பிடல்ஸ் அணிக்கு எதிரான வது லீக். ேபாட்டியில் விைளயாட உள்ளது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ருதுராஜ் ெகய்க்வாட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெசன்ைன சூப்பர் கிங்ஸ் அணிைய தைலைம தாங்கி. வழிநடத்துகிறார்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 37,
+    "annotations": [
+      {
+        "target_entity": "சன்ைரசர்ஸ் ஐதராபாத்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய ேதர்வு. ெசய்தது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபட் கம்மின்ஸ்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய முடிவு. ெசய்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "குஜராத் ைடட்டன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "சன்ைரசர்ஸ் ஐதராபாத் அணிக்கு எதிரான லீக். ேபாட்டியில் விைளயாட உள்ளது",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 38,
+    "annotations": [
+      {
+        "target_entity": "மயங்க் யாதவ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "145-155. 3 கி மீ ேவகத்தில் பந்துவசீ ி விக்ெகட்டுகைள,. (155.80. ) ைகப்பற்றி நடப்பு ஐ பி எல் ெதாடரின் அதிேவக பந்துவச்ீ சு கி மீ, சாதைனைய பைடத்து ஆட்டநாயகன் விருது ெவன்று பல்ேவறு தரப்பினரின். பாராட்ைடப் ெபற்றார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பிரட் லீ",
+        "opinion_by_target_entity": "இந்தியா தனது ேவகப்பந்து வச்ீ சாளைர. கண்டுபிடித்துள்ளது மயங்க் யாதவின் மிரட்டலான ேவகம் மிகவும். ஈர்க்கக்கூடியதாக இருக்கிறது என்று பாராட்டினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "லக்ேனா சூப்பர் ெஜயன்ட்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "21 பஞ்சாப் அணிைய ரன்கள் வித்தியாசத்தில் வழ்ீ த்தி. ெவற்றி ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "பஞ்சாப் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "102 ரன்கள் ெதாடக்க கூட்டணிைய அைமத்த 21. ேபாதிலும் ரன்கள் வித்தியாசத்தில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 39,
+    "annotations": [
+      {
+        "target_entity": "பாபர் அசாம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 பாகிஸ்தான் டி மற்றும் ஒருநாள் கிரிக்ெகட். அணிகளின் ேகப்டனாக மீண்டும் நியமிக்கப்பட்டுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "(..), பாகிஸ்தான் கிரிக்ெகட் வாரியம் பி சி பி",
+        "opinion_by_target_entity": "ேதர்வுக்குழுவின் ஒருமித்த பரிந்துைரயின் அடிப்பைடயில் பாபர் அசாைம பாகிஸ்தான் ஆண்கள் கிரிக்ெகட் அணியின் 20. ஒருநாள் மற்றும் டி அணிகளின் ேகப்டனாக மீண்டும் நியமித்தது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெமாசின் நக்வி",
+        "opinion_by_target_entity": "ேதர்வுக்குழுவின் பரிந்துைரைய ெதாடர்ந்து பாபர். அசாைம ெவள்ைளப்பந்து அணிகளின் ேகப்டனாக நியமித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ஷகீன் ஷா அப்ரிடி",
+        "opinion_by_target_entity": "ேகப்டன் பதவியில் இருந்து விலக முடிவு. எடுத்துள்ளதாக தகவல்கள் ெவளியாகின",
+        "opinion_on_target_entity": "அவரது ேகப்டன்ஷிப் ெசயல்பாட்டில் பாகிஸ்தான். கிரிக்ெகட் வாரிய நிர்வாகத்திற்கு திருப்தியில்ைல என்று கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஷான் மசூத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அவரது ேகப்டன்ஷிப் ெசயல்பாட்டில் பாகிஸ்தான். கிரிக்ெகட் வாரிய நிர்வாகத்திற்கு திருப்தியில்ைல என்று கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 40,
+    "annotations": [
+      {
+        "target_entity": "ெகால்கத்தா ைநட் ைரடர்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. ரன்ேரட் அடிப்பைடயில் ஐ பி எல் புள்ளிப்பட்டியலில். முதலிடத்தில் உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மும்ைப இந்தியன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இதுவைர ெவற்றிக்கணக்ைக ெதாடங்காமல். புள்ளிப்பட்டியலில் கைடசி இடத்தில் உள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "முஸ்தாபிசுர் ரகுமான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "7 விக்ெகட்டுகளுடன் ஊதா நிற ெதாப்பிக்கான. பட்டியலில் முதலிடத்தில் உள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "விராட் ேகாலி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "181 ரன்களுடன் ஆரஞ்சு நிற ெதாப்பிக்கான. பட்டியலில் முதலிடத்தில் உள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 இதுவைர ெவற்றிகைள ெபற்ற அணிகளில் ஒன்றாக. உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ராஜஸ்தான் ராயல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 இதுவைர ெவற்றிகைள ெபற்ற அணிகளில் ஒன்றாக. உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "குஜராத் ைடட்டன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "2 இதுவைர ெவற்றிகைள ெபற்ற அணிகளில் ஒன்றாக. உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 41,
+    "annotations": [
+      {
+        "target_entity": "ருதுராஜ் ெகய்க்வாட்",
+        "opinion_by_target_entity": "6 பவுலர்கள் முதல் ஓவர்களுக்கு பிறகு சிறப்பாக, ெசயல்பட்டதாகவும் ரச்சின் ரவந்ீ திரா பந்துகைள தவறவிட்டதும் பவர், பிேளவில் ெசாதப்பியதும் ேதால்விக்கு காரணம் என்றும் இரண்டு ெவற்றிகளுக்கு பிறகு ஒரு ேதால்வி வருவது இயல்பானது என்பதால். கவைலப்பட ேதைவயில்ைல என்றும் கூறினார்",
+        "opinion_on_target_entity": "இந்த சீசனில் ேகப்டனாக ெபாறுப்ேபற்ற பிறகு முதல். முைறயாக ேதால்விைய சந்தித்தார்",
+        "polarity_towards_target_entity": "Factual",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெடல்லி அணியிடம் ரன்கள் வித்தியாசத்தில். ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "191 ரன்கள் குவித்து ெசன்ைன சூப்பர் கிங்ஸ் அணிைய 20. ரன்கள் வித்தியாசத்தில் வழ்ீ த்தியது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மேகந்திர சிங் ேதானி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "16 37 பந்துகளில் ரன்கள் எடுத்து இறுதிவைர ேபாராடி. ெசன்ைன அணி ரசிகர்களிைடேய உற்சாகத்ைத ஏற்படுத்தினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ரச்சின் ரவந்ீ திரா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பிட்சில் இருந்த கூடுதல் ஸ்விங் காரணமாக பந்துகைள தவறவிட்டது ேதால்விக்கான முக்கிய காரணங்களில் ஒன்றாக. ருதுராஜ் ெகய்க்வாட் குறிப்பிட்டார்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 42,
+    "annotations": [
+      {
+        "target_entity": "வனிந்து ஹசரங்கா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இடது குதிகால் பகுதியில் ஏற்பட்ட காயம் காரணமாக 20.. எதிர்வரும் டி உலகக்ேகாப்ைபைய கருத்தில் ெகாண்டு நடப்பு ஐ பி எல். ெதாடரில் இருந்து முழுைமயாக விலக உள்ளதாக தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சன்ைரசர்ஸ் ஐதராபாத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அணியில் இடம்ெபற்றிருந்த வனிந்து ஹசரங்கா. ெதாடரில் இருந்து விலக உள்ளதாக ெசய்தி ெதரிவிக்கிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெகால்கத்தா ைநட் ைரடர்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. நடப்பு ஐ பி எல் ெதாடரின் புள்ளிப்பட்டியலில் முதல். நான்கு அணிகளில் ஒன்றாக உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. நடப்பு ஐ பி எல் ெதாடரின் புள்ளிப்பட்டியலில் முதல். நான்கு அணிகளில் ஒன்றாக உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ராஜஸ்தான் ராயல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. நடப்பு ஐ பி எல் ெதாடரின் புள்ளிப்பட்டியலில் முதல். நான்கு அணிகளில் ஒன்றாக உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "குஜராத் ைடட்டன்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. நடப்பு ஐ பி எல் ெதாடரின் புள்ளிப்பட்டியலில் முதல். நான்கு அணிகளில் ஒன்றாக உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 43,
+    "annotations": [
+      {
+        "target_entity": "ஆஸ்திேரலிய மகளிர் கிரிக்ெகட் அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "10 வங்காளேதசத்ைத விக்ெகட் வித்தியாசத்தில் 20 1-0 வழ்ீ த்தி அபார ெவற்றி ெபற்று டி ெதாடரில் என்ற கணக்கில் முன்னிைல. ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "வங்காளேதச மகளிர் கிரிக்ெகட் அணி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "126, 10 ரன்கள் மட்டுேம எடுத்து ஆஸ்திேரலியாவிடம். விக்ெகட் வித்தியாசத்தில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "அலிசா ஹலீ ி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "65 ரன்கள் எடுத்து ஆஸ்திேரலிய அணியின். ெவற்றிக்கு முக்கிய பங்காற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெபத் மூனி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "55 ரன்கள் எடுத்து ஆஸ்திேரலிய அணியின். ெவற்றிக்கு முக்கிய பங்காற்றினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "நிகர் சுல்தானா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "62 வங்காளேதச அணிக்காக அதிகபட்சமாக ரன்கள். எடுத்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 44,
+    "annotations": [
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெசன்ைன சூப்பர் கிங்ஸ் அணிைய ரன்கள். வித்தியாசத்தில் வழ்ீ த்தி ெவற்றி ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "192 20 ரன்கள் இலக்ைக எட்ட முடியாமல் ரன்கள். வித்தியாசத்தில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மேகந்திர சிங் ேதானி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "16 37 பந்துகளில் ரன்கள் எடுத்து இறுதிவைர. ேபாராடினார் ேபாட்டி முடிந்த பிறகு விசாகப்பட்டினம் ைமதான ஊழியர்கள் அவருடன் புைகப்படம் எடுத்துக்ெகாண்டது சமூக வைலத்தளங்களில். ைவரலாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ேடவிட் வார்னர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "52. ெடல்லி அணிக்காக ரன்கள் எடுத்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ரிஷப் பண்ட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "51. ெடல்லி அணிக்காக ரன்கள் எடுத்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "விசாகப்பட்டினம் ைமதான ஊழியர்கள்",
+        "opinion_by_target_entity": "ேபாட்டி முடிந்த பின்னர் மேகந்திர சிங் ேதானியுடன். புைகப்படம் எடுத்துக்ெகாண்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 45,
+    "annotations": [
+      {
+        "target_entity": "கலீல் அஹமது",
+        "opinion_by_target_entity": "ெசன்ைன சூப்பர் கிங்ஸ் அணி எப்ேபாதும் தனது.. அைனத்து ஐ பி எல் ேபாட்டிகைளயும் ெசாந்த ைமதானத்தில் விைளயாடுவது, ேபால ரசிகர்களின் ஆதரைவ ெபறுகிறது என்றும் அைத தாங்களும் மதித்து, அனுபவிப்பதாகவும் ேபாட்டி முடிவில் ெடல்லி ரசிகர்களும். மகிழ்ச்சியைடந்திருப்பார்கள் என்றும் கூறினார்",
+        "opinion_on_target_entity": "ெடல்லி அணிக்காக ஆட்டநாயகன் விருது. ெவன்றார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ைன சூப்பர் கிங்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "எந்த ைமதானத்தில் விைளயாடினாலும் ெசாந்த ைமதானத்தில் விைளயாடுவது ேபான்ற ரசிகர்களின் ஆதரைவ ெபறும். அணியாக விவரிக்கப்படுகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "மேகந்திர சிங் ேதானி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ரசிகர்களிடமிருந்து மிகுந்த வரேவற்பும் ஆதரவும். ெபற்று வருகிறார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெசன்ைன சூப்பர் கிங்ஸ் அணிைய ரன்கள். வித்தியாசத்தில் வழ்ீ த்தி ெவற்றி ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 46,
+    "annotations": [
+      {
+        "target_entity": "ரிஷப் பண்ட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "குறித்த ேநரத்தில் பந்து வசீ ாமல்..12 தாமதப்படுத்தியதால் ஐ பி எல் நடத்ைத விதிமுைறகளின்படி ரூ லட்சம். அபராதம் விதிக்கப்பட்டது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெசன்ைன சூப்பர் கிங்ஸ் அணிைய ரன்கள். வித்தியாசத்தில் வழ்ீ த்தி ெவற்றி ெபற்றது ஆனால் இந்த சீசனில் முதல் முைறயாக ெமதுவான ஓவர் வச்ீ சு விதிமீறலில் ஈடுபட்டதாக பதிவு. ெசய்யப்பட்டது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "சுப்மன் கில்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெசன்ைனக்கு எதிரான முந்ைதய ேபாட்டியில் குறித்த.12 ேநரத்தில் பந்து வசீ ாமல் தாமதப்படுத்தியதற்காக ரூ லட்சம் அபராதம். விதிக்கப்பட்டது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 47,
+    "annotations": [
+      {
+        "target_entity": "ரிஷப் பண்ட்",
+        "opinion_by_target_entity": "எங்கள் அணியின் பந்துவச்ீ சாளர்கள் மிகச்சிறப்பாக. ெசயல்பட்டனர் கடந்த ேபாட்டிகளில் ெசய்த தவறுகைள சரிெசய்துள்ேளாம் ப்ரித்வி ஷாவுக்கு சரியான ேநரத்தில் வாய்ப்பு வழங்கப்பட்டு அவர் அைத. சிறப்பாக பயன்படுத்தினார் முேகஷ் குமாரும் சிறப்பாக பந்துவசீ ினார் ஒரு 100. கிரிக்ெகட் வரீ ராக எப்ேபாதும் சதவதீ பங்களிப்ைப வழங்க விரும்புகிேறன் நீண்ட இைடெவளிக்குப் பிறகு மீண்டும் கிரிக்ெகட்டுக்கு திரும்பியது மகிழ்ச்சி. அளிக்கிறது என்று கூறினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெசன்ைன சூப்பர் கிங்ஸ் அணிைய ரன்கள். வித்தியாசத்தில் வழ்ீ த்தி ெவற்றி ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ப்ரித்வி ஷா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "கிைடத்த வாய்ப்ைப சிறப்பாக பயன்படுத்தியதாக. ரிஷப் பண்ட் பாராட்டினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "முேகஷ் குமார்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மிகச்சிறப்பான பந்துவச்ீ ைச ெவளிப்படுத்தியதாக. ரிஷப் பண்ட் பாராட்டினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 48,
+    "annotations": [
+      {
+        "target_entity": ". மும்ைப சிட்டி எப் சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "19 12, 5, 2 ேபாட்டிகளில் ெவற்றி டிரா ேதால்வியுடன் 41. புள்ளிகள் ெபற்று புள்ளிப்பட்டியலில் முதலிடத்தில் உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": ". ஐதராபாத் எப் சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "19 1, 5, 13 8 ேபாட்டிகளில் ெவற்றி டிரா ேதால்வியுடன். புள்ளிகள் ெபற்று புள்ளிப்பட்டியலில் கைடசி இடத்தில் உள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 49,
+    "annotations": [
+      {
+        "target_entity": "., ெசன்ைனயின் எப் சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3-2 ேமாகன் பகான் அணிைய என்ற ேகால் கணக்கில். வழ்ீ த்தி ெவற்றி ெபற்றது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ேமாகன் பகான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". 3-2 ெசன்ைனயின் எப் சி அணியிடம் என்ற ேகால். கணக்கில் ேதால்வியைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ேஜார்டான் முர்ேர",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". ெசன்ைனயின் எப் சி அணிக்காக ஒரு ேகால். அடித்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ரியான் எட்வர்ட்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". ெசன்ைனயின் எப் சி அணிக்காக ஒரு ேகால். அடித்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "இர்பான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". ெசன்ைனயின் எப் சி அணிக்காக ெவற்றிக்கு. முக்கியமான ஒரு ேகால் அடித்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 50,
+    "annotations": [
+      {
+        "target_entity": "ெடல்லி ேகப்பிடல்ஸ்",
+        "opinion_by_target_entity": "20 டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்து 5 191. ஓவர்களில் விக்ெகட் இழப்பிற்கு ரன்கள் எடுத்தது",
+        "opinion_on_target_entity": "192 ரன்கள் இலக்ைக ெசன்ைன சூப்பர் கிங்ஸ். அணிக்கு நிர்ணயித்தது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ரிஷப் பண்ட்",
+        "opinion_by_target_entity": "டாஸ் ெவன்று முதலில் ேபட்டிங் ெசய்ய ேதர்வு,, ெசய்து அைரசதம் அடித்து அணியின் ஸ்ேகாைர உயர்த்தினார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேடவிட் வார்னர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "52 ரன்கள் எடுத்து ெடல்லி அணிக்கு சிறப்பான. ெதாடக்கத்ைத வழங்கினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "பிரித்வி ஷா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "43 ரன்கள் எடுத்து ெடல்லி அணிக்கு சிறப்பான. ெதாடக்கத்ைத வழங்கினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மதீஷா பதிரனா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "3 ெசன்ைன அணிக்காக சிறப்பாக பந்துவசீ ி. விக்ெகட்டுகைள வழ்ீ த்தினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 51,
+    "annotations": [
+      {
+        "target_entity": "ஹரிஷ் கல்யாண்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "தமிழ் சினிமாவில் வளர்ந்து வரும் கதாநாயகராக, ' ' திகழ்வதுடன் பார்க்கிங் திைரப்படத்தின் ெவற்றிைய ெதாடர்ந்து அதன். இரண்டாம் பாகத்திலும் நடிப்பார் என கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "பார்க்கிங்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".. ரசிகர்களின் வரேவற்ைபப் ெபற்று ஓ டி டி தளத்திலும் கவனம் ஈர்த்ததால் இரண்டாம் பாகம் உருவாக்க. திட்டமிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ராம்குமார் பாலகிருஷ்ணன்",
+        "opinion_by_target_entity": "பார்க்கிங் திைரப்படத்தின் இரண்டாம் பாகத்திற்கான. கைத எழுதும் பணிகைள ெதாடங்கியுள்ளார் என்று கூறப்படுகிறது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 52,
+    "annotations": [
+      {
+        "target_entity": "க்ரூ",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "முதல் இரண்டு நாட்களில் உலகம் முழுவதும்.19.25, ரூ ேகாடி வசூலித்ததுடன் ெபண்கைள முதன்ைமப்படுத்தி ெவளியான இந்தி திைரப்படங்களில் முதல் நாளில் அதிக வசூல் ெசய்த திைரப்படம் என்று. அதிகாரப்பூர்வமாக அறிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "ெபண்கைள முதன்ைமப்படுத்தி ெவளியான இந்தி ' ' திைரப்படங்களில் க்ரூ முதல் நாளில் அதிக வசூல் ெசய்த திைரப்படம் என்று. அதிகாரப்பூர்வமாக ெதரிவித்துள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 53,
+    "annotations": [
+      {
+        "target_entity": "விமல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பசங்க களவாணி கலகலப்பு ேகடி பில்லா கில்லாடி, ' ரங்கா உள்ளிட்ட ெவற்றிப்படங்களில் நடித்துள்ளதுடன் தற்ேபாது ேதசிங்கு ராஜா 2' '. '. மற்றும் மா ெபா சி திைரப்படங்களில் நடித்து வருகிறார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "2, ேதசிங்கு ராஜா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பர்ஸ்ட் லுக் ேபாஸ்டர் நல்ல வரேவற்ைபப்,, ெபற்றுள்ளதுடன் படம் விைரவில் ெவளியாகும் என கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "., மா ெபா சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "படத்தின் முக்கிய அறிவிப்பு அதிகாரப்பூர்வமாக. ெவளியாக இருப்பதாக ெதரிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "'. ' மா ெபா சி திைரப்படத்தின் முக்கிய அறிவிப்பு நாைள 5. மாைல மணிக்கு ெவளியாகும் என்று அதிகாரப்பூர்வமாக அறிவித்துள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 54,
+    "annotations": [
+      {
+        "target_entity": "பார்த்திபன்",
+        "opinion_by_target_entity": "' ' ' ' புதிய பாைத திைரப்படத்ைத டார்க் ெவப் என்ற, ெபயரில் மீண்டும் ரீேமக் ெசய்து அதில் நாேன நடிக்க திட்டமிட்டுள்ேளன் ' ' தற்ேபாது இயக்கி வரும் டீன்ஸ் படத்திற்குப் பிறகு அந்த பணிகைள. ெதாடங்குேவன் என்று ெதரிவித்தார்",
+        "opinion_on_target_entity": "' இயக்குநரும் நடிகருமான அவர் இயக்கி நடித்த புதிய ' பாைத அவரது திைரயுலக வாழ்க்ைகயில் முக்கியமான ெவற்றிப்படமாக. குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "புதிய பாைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "1989-, ல் ெவளியாகி ெபரிய ெவற்றி ெபற்றதுடன் ' '. தற்ேபாது டார்க் ெவப் என்ற ெபயரில் ரீேமக் ெசய்யப்பட உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "அழகி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "22 ஆண்டுகள் நிைறவு ெபற்றைத முன்னிட்டு. மறுெவளியடுீ ெசய்யப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 55,
+    "annotations": [
+      {
+        "target_entity": "விஜய்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ', ேகாட் படத்தில் நடித்து வருவதுடன் அடுத்த படத்துடன் சினிமாவில் இருந்து விலகி முழுேநர அரசியலில் ஈடுபட, உள்ளதாகவும் அவரது கைடசி படத்ைத ெஹச் விேனாத் இயக்குவார் என்று. தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": ". ெஹச் விேனாத்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "விஜய்யின் கைடசி படத்ைத இயக்க உள்ளதாக. தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "( ), தி கிேரட்டஸ்ட் ஆப் ஆல் ைடம் ேகாட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "விஜய் இரண்டு ேவடங்களில் நடித்து வரும். திைரப்படமாக குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "தமிழக ெவற்றிக்கழகம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அடுத்த சட்டப்ேபரைவ ேதர்தலில் தீவிரமாக களம். இறங்க உள்ளதாக கூறப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 56,
+    "annotations": [
+      {
+        "target_entity": "( ), தி கிேரட்டஸ்ட் ஆப் ஆல் ைடம் ேகாட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "படப்பிடிப்பு இறுதிக்கட்டத்ைத எட்டியுள்ளதுடன் டீசர் 22- விஜய்யின் பிறந்தநாளான ஜூன் ம் ேததி ெவளியாகும் என தகவல். ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "விஜய்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேகரளாவில் ரசிகர்களிடம் அேமாக வரேவற்ைபப், ெபற்றதுடன் இப்படத்தில் ஒரு பாடைலயும் பாட உள்ளதாக தகவல். ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ேகரள ரசிகர்கள்",
+        "opinion_by_target_entity": "நடிகர் விஜய்க்கு அேமாக வரேவற்பு அளித்து அவைரக் காண படப்பிடிப்பு தளம் மற்றும் அவர் ெசல்லும் இடங்களில். திரண்டனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 57,
+    "annotations": [
+      {
+        "target_entity": "சிவகார்த்திேகயன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' அயலான் திைரப்படம் வசூல் மற்றும் விமர்சன, ' ' ரீதியாக நல்ல வரேவற்ைபப் ெபற்றைதத் ெதாடர்ந்து அமரன் மற்றும்.. ஏ ஆர் முருகதாஸ் இயக்கும் புதிய படங்களில் நடித்து வருகிறார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "அயலான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "வசூல் ரீதியாகவும் விமர்சன ரீதியாகவும் நல்ல. வரேவற்ைபப் ெபற்ற திைரப்படமாக குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "வித்யுத் ஜம்வால்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". ஏ ஆர் முருகதாஸ் இயக்கும் சிவகார்த்திேகயன். படத்தில் வில்லனாக நடித்து வருவதாக தகவல் ெவளியாகியுள்ளது அவர். மீண்டும் தமிழ்ப் படத்தில் நடிப்பது எதிர்பார்ப்ைப ஏற்படுத்தியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": ". 23, எஸ் ேக",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இந்தாண்டு தீபாவளிக்கு ெவளியிட படக்குழு. திட்டமிட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 58,
+    "annotations": [
+      {
+        "target_entity": "ராமராஜன்",
+        "opinion_by_target_entity": "2010- ல் ஏற்பட்ட விபத்தில் மயிரிைழயில் உயிர், தப்பியதாகவும் ரசிகர்கள் மற்றும் தமிழக மக்களின் பிரார்த்தைனயால்தான், ' ' மீண்டும் நடிக்க முடிந்ததாகவும் சாமானியன் சிறந்த திைரக்கைதயுடன், உருவாகியுள்ளதாகவும் படம் பார்ப்பவர்கள் உணர்ச்சிவசப்படுவார்கள் என்றும் இைளயராஜாவின் பாடல்கள்தான் தனது திைரயுலக வாழ்க்ைகைய. நிைலநிறுத்தியதாகவும் ெதரிவித்தார்",
+        "opinion_on_target_entity": "' ' சுமார் பத்து ஆண்டுகளுக்கு பிறகு சாமானியன் திைரப்படத்தின் மூலம் கதாநாயகனாக மீண்டும் தமிழ் சினிமாவிற்கு. திரும்பியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "சாமானியன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "உலகில் பிறந்த ஒவ்ெவாருவரும், ெதாடர்புபடுத்திக்ெகாள்ளக்கூடிய கைதையக் ெகாண்ட உணர்ச்சிபூர்வமான. திைரப்படமாக ராமராஜன் பாராட்டினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ராேகஷ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ராமராஜனுக்கு ெபாருத்தமான அருைமயான திைரக்கைதயுடன் படத்ைத மிக அழகாக இயக்கியுள்ளார் என்று ராமராஜன். பாராட்டினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "இைளயராஜா",
+        "opinion_by_target_entity": "ஆறு பாடல்களுடன் ஒரு படம் ெகாண்டு வா உனக்காக இைசயைமத்து தருகிேறன் என்று ராமராஜனிடம் கூறியதாக. ெதரிவிக்கப்பட்டது",
+        "opinion_on_target_entity": "ராமராஜனின் திைரயுலக ெவற்றிக்கு காரணமான, காலத்தால் அழியாத பாடல்கைள வழங்கியவர் என்றும் உலக அளவில் ேவறு எந்த இைசயைமப்பாளரும் ெபறாத புகைழப் ெபற்றவர் என்றும் ராமராஜன். புகழ்ந்தார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 59,
+    "annotations": [
+      {
+        "target_entity": "ைபயா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அதிரடி ஆக்சன் மற்றும் டிராவலிங் திரில்லர், 14 திைரப்படமாக ெவளியாகி ரசிகர்களிடம் நல்ல வரேவற்ைபப் ெபற்றதுடன் -. ஆண்டுகளுக்கு பிறகு மீண்டும் திைரயரங்குகளில் ரீ ரிலீசாக உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "' ' 11- ைபயா திைரப்படம் வருகிற ஏப்ரல் ந்ேததி மீண்டும் -. திைரயரங்குகளில் ரீ ரிலீசாகும் என்று அறிவித்துள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "யுவன் சங்கர் ராஜா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' ைபயா திைரப்படத்திற்கு இைசயைமத்த பாடல்கள். அைனத்தும் ரசிகர்கைள தாளம் ேபாட ைவத்தன",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 60,
+    "annotations": [
+      {
+        "target_entity": "மஞ்சுெமல் பாய்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேகரளாைவ விட தமிழகத்தில் ெபரும் ெவற்றிைய,200 ெபற்று அதிக வசூல் ஈட்டியதுடன் மைலயாள சினிமாவில் உலகளவில் ரூ. ேகாடி வசூலித்த முதல் திைரப்படம் என்ற ெபருைமைய ெபற்றுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "' ' மஞ்சுெமல் பாய்ஸ் திைரப்படத்தின் ெதலுங்கு. டிைரலைர ெவளியிட்டுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "மஞ்சுெமல் பாய்ஸ் ெதலுங்கு டிைரலர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". இைணயத்தில் ைவரலாகி வருகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 61,
+    "annotations": [
+      {
+        "target_entity": "தக் ைலப்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆக்சன் திைரப்படமாக உருவாகி வரும் நிைலயில். படப்பிடிப்பு நைடெபற்று வருகிறது துல்கர் சல்மான் மற்றும் ெஜயம் ரவி, விலகியதாகவும் அவர்களுக்கு பதிலாக சிம்பு மற்றும் அருண் விஜய். இைணந்துள்ளதாக தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "துல்கர் சல்மான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' கால்ஷீட் பிரச்சிைன காரணமாக தக் ைலப். திைரப்படத்தில் இருந்து விலகியதாக ெதரிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "சிம்பு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' தக் ைலப் திைரப்படத்தில் துல்கர் சல்மானுக்கு. பதிலாக நடிக்க உள்ளதாக ெதரிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெஜயம் ரவி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' கால்ஷீட் பிரச்சிைன காரணமாக தக் ைலப். திைரப்படத்தில் இருந்து ெவளிேயறியதாக கூறப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அருண் விஜய்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' தக் ைலப் திைரப்படத்தில் ெஜயம் ரவிக்கு பதிலாக. ஒப்பந்தமாகியுள்ளதாக தகவல் ெவளியாகியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 62,
+    "annotations": [
+      {
+        "target_entity": "அமீர்",
+        "opinion_by_target_entity": "ஜாபர் சாதிக் வழக்கு ெதாடர்பான விசாரைணைய. எதிர்ெகாள்ள தயாராக உள்ேளன் எந்த தயக்கமும் இல்லாமல் என் தரப்பிலுள்ள. 100 உண்ைமையயும் நியாயத்ைதயும் விளக்குேவன் இைறவன் அருளால். சதவதீ ம் ெவற்றியுடன் திரும்புேவன் என்று ெதரிவித்தார்",
+        "opinion_on_target_entity": "ஜாபர் சாதிக்குடன் உள்ள ெதாடர்பு குறித்து ேபாைதப்ெபாருள் தடுப்பு பிரிவு விசாரைணக்கு ஆஜராகுமாறு சம்மன். அனுப்பப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஜாபர் சாதிக்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".2,000 ரூ ேகாடி மதிப்புள்ள ேபாைதப்ெபாருள் கடத்தல், வழக்கில் ைகது ெசய்யப்பட்டதுடன் ேபாைதப்ெபாருள் கடத்தல் பணத்தில். திைரப்படங்கைள தயாரித்ததாக விசாரைணயில் ெதரியவந்துள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ேபாைதப்ெபாருள் தடுப்பு பிரிவு",
+        "opinion_by_target_entity": "2- அமீர் வருகிற ம் ேததி ெடல்லி அலுவலகத்தில். ேநரில் ஆஜராக ேவண்டும் என்று சம்மன் அனுப்பியுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 63,
+    "annotations": [
+      {
+        "target_entity": "ஆடு ஜவீ ிதம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".7.60 முதல் நாளில் ரூ ேகாடிக்கும் ேமலாக வசூல் ெசய்து மிகப்ெபரிய ெதாடக்கத்ைத ெபற்ற மைலயாளப் படங்களில் ஒன்றாக,21.60 அைமந்ததுடன் மூன்று நாட்களில் ரூ ேகாடிக்கும் ேமல் வசூல். ெசய்துள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பிருத்விராஜ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' ஆடு ஜவீ ிதம் திைரப்படத்தின் கதாநாயகனாக. நடித்துள்ளார்",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 64,
+    "annotations": [
+      {
+        "target_entity": "க்ரூ",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "முதல் இரண்டு நாட்களில் உலகம் முழுவதும்.19.25, ரூ ேகாடி வசூலித்ததுடன் ெபண்கைள முதன்ைமப்படுத்தி ெவளியான இந்தி திைரப்படங்களில் முதல் நாளில் அதிக வசூல் ெசய்த திைரப்படம் என்று. அதிகாரப்பூர்வமாக அறிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "ெபண்கைள முதன்ைமப்படுத்தி ெவளியான இந்தி ' ' திைரப்படங்களில் க்ரூ முதல் நாளில் அதிக வசூல் ெசய்த திைரப்படம் என்று. அதிகாரப்பூர்வமாக ெதரிவித்துள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 65,
+    "annotations": [
+      {
+        "target_entity": "ஜாபர் சாதிக்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".2,000 ரூ ேகாடி மதிப்பிலான ேபாைதப்ெபாருள், கடத்தல் வழக்கில் ெதாடர்புைடயவர் என விசாரைணயில் ெதரியவந்து. தைலமைறவாக இருந்த நிைலயில் ைகது ெசய்யப்பட்டார்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "அமீர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஜாபர் சாதிக் ெதாடர்புைடய வழக்கில் விசாரைணக்காக மத்திய ேபாைதப்ெபாருள் தடுப்பு பிரிவு அலுவலகத்தில் ேநரில். ஆஜராகுமாறு சம்மன் அனுப்பப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மத்திய ேபாைதப்ெபாருள் தடுப்பு பிரிவு",
+        "opinion_by_target_entity": "ஜாபர் சாதிக் ெதாடர்புைடய வழக்கில் இயக்குநர் அமீர் 2- வருகிற ந்ேததி ெடல்லி அலுவலகத்தில் ேநரில் ஆஜராக ேவண்டும் என்று. சம்மன் அனுப்பியுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 66,
+    "annotations": [
+      {
+        "target_entity": "ேமாகன்லால்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' ' ெஜயிலர் திைரப்படத்தில் அவரது நடிப்பு ரசிகர்களால். ' ' ெபரிதும் பாராட்டப்பட்டது மைலக்ேகாட்ைட வாலிபன் விமர்சகர்களிைடேய..416 பாராட்ைடப் ெபற்றது ேமலும் அவரது ெசாத்து மதிப்பு சுமார் ரூ ேகாடி என. ெதரிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ெஜயிலர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ேமாகன்லாலின் காட்சிகள் ரசிகர்களால் ெபரிதும். பாராட்டப்பட்டன",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "மைலக்ேகாட்ைட வாலிபன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெபரிய அளவில் ெவற்றி ெபறவில்ைல என்றாலும். விமர்சகர்களிைடேய பாராட்டுகைளப் ெபற்றது",
+        "polarity_towards_target_entity": "Mixed",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "2:, எல் எம்புரான்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "லூசிபர் திைரப்படத்தின் இரண்டாம் பாகமாக, உருவாகி வரும் நிைலயில் பல ரசிகர்கள் ஆவலுடன் எதிர்பார்க்கும் படமாக. உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 67,
+    "annotations": [
+      {
+        "target_entity": "சாரா அலி கான்",
+        "opinion_by_target_entity": "ேகாவிலில் யாரும் புைகப்படம் எடுக்க ேவண்டாம், என்று கனிவுடன் ேகட்டுக் ெகாண்டதுடன் ேகாவிலுக்கு ெவளிேய. அமர்ந்திருந்தவர்களுக்கு இனிப்பு ெபட்டிகைள வழங்கினார்",
+        "opinion_on_target_entity": ". அவரது ெசயல் பலராலும் பாராட்டப்பட்டது ரசிகர்கள் ' ', ' ', அவைர மிகவும் அன்பான இதயம் ெகாண்டவர் மிகவும் உண்ைமயான ெசயல் ' '. மிகவும் அழகான ெசயல் என்று பாராட்டினர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 68,
+    "annotations": [
+      {
+        "target_entity": ". சுந்தர் சி",
+        "opinion_by_target_entity": "' 4' அரண்மைன மற்ற மூன்று பாகங்கைள விட. மாறுபட்ட ேகாணத்தில் இருக்கும் தனது முந்ைதய படங்கேள ெதாடர்ந்து ேபய், படங்கைள இயக்க ைதரியம் ெகாடுத்ததாகவும் ெசன்ைனையச் ேசர்ந்த, ெதாழில்நுட்பக் கைலஞர்கைளக் ெகாண்டு கிராபிக்ஸ் பணிகைள ெசய்ததாகவும். தமிழ் கைலஞர்களின் திறைம உலகத் தரத்தில் இருப்பதாகவும் ெதரிவித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "4, அரண்மைன",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". டிெரய்லர் நல்ல வரேவற்ைபப் ெபற்றுள்ளது ேமலும் முந்ைதய பாகங்கைள விட மாறுபட்ட ேகாணத்தில் உருவாகியுள்ளதாக. கூறப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ைன ெடக்னஷீ ியன்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஹாலிவுட் திைரப்படங்களிலும் பயன்படுத்தப்படும், ' 4' அளவுக்கு திறைம வாய்ந்தவர்கள் என்றும் அரண்மைன படத்தின் கிராபிக்ஸ்., பணிகைள சிறப்பாக ேமற்ெகாண்டதாகவும் சுந்தர் சி பாராட்டினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "விஜய் ேசதுபதி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "' 4' கால்ஷீட் பிரச்சிைன காரணமாக அரண்மைன. திைரப்படத்தில் நடிக்க முடியவில்ைல",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 69,
+    "annotations": [
+      {
+        "target_entity": "ஒயிட் ேராஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "டிைரலர் மற்றும் முதல் பாடல் கவனம் ெபற்ற, நிைலயில் தற்ேபாது ெவளியிடப்பட்ட ைடட்டில் பாடலும் இைணயத்தில். ைவரலாகி வருகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "படக்குழு",
+        "opinion_by_target_entity": "'I've Arrive ( )' ' ' நாேன வந்ேதன் என்ற ஒயிட் ேராஸ். திைரப்படத்தின் ைடட்டில் பாடைல ெவளியிட்டுள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "I've Arrive ( ), நாேன வந்ேதன்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". பாடல் இைணயத்தில் ைவரலாகி வருகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "மங்ைக",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "நல்ல வரேவற்ைபப் ெபற்ற திைரப்படமாக. குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 70,
+    "annotations": [
+      {
+        "target_entity": "ராஷ்மிகா மந்தனா",
+        "opinion_by_target_entity": "வலுவூட்டும் உடற்பயிற்சி ெசய்யும் ேநரம் எனக்கு. மகிழ்ச்சியாக இருக்கும் என்று ெதரிவித்துள்ளார்",
+        "opinion_on_target_entity": "அவரது உடற்பயிற்சி வடிீ ேயாைவ பார்த்த ரசிகர்கள், அவரது கடின உைழப்ைப பாராட்டி பலருக்கு முன்னுதாரணம் என்றும், ' ' கடினமான பயிற்சிகைள எளிதாக ெசய்கிறார் என்றும் இன்டர்ேநஷனல் கிரஷ். என்றும் கருத்து ெதரிவித்துள்ளனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "புஷ்பா தி ரூல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "முதல் ேதாற்ற ேபாஸ்டர் மற்றும் ைடட்டில் டீசர். ெவளியாகி கவனம் ெபற்றுள்ளன",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 71,
+    "annotations": [
+      {
+        "target_entity": "ராகவா லாரன்ஸ்",
+        "opinion_by_target_entity": "சிவசக்திக்கு உதவியைதப் ேபால நீயும் பிறருக்கு, ; உதவ ேவண்டும் என்றும் கல்வி சக்திவாய்ந்த ஆயுதம் அதன்மூலம் உலைகேய, மாற்றலாம் என்றும் வார்த்ைதகைள விட ெசயல் வலிைம மிக்கது என்றும். ெதரிவித்துள்ளார்",
+        "opinion_on_target_entity": "ஆதரவற்ற குழந்ைதகளுக்கு உதவி ெசய்து அவர்களின் கல்வி மற்றும் எதிர்காலத்ைத ஆதரித்த அவரது ெசயல், ெநகிழ்ச்சியூட்டுவதாகவும் வடிீ ேயா சமூக வைலதளங்களில் ைவரலாக பரவி. வருவதாகவும் குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "சிவசக்தி",
+        "opinion_by_target_entity": "காவல் உதவி ஆய்வாளராக ேவண்டும் என்பது தனது,, கனவு என்றும் நிைறய ேபருக்கு உதவ விரும்புவதாகவும் கூறியுள்ளார்",
+        "opinion_on_target_entity": "கணிதத்தில் பட்டப்படிப்ைப முடித்து தனியார், நிறுவனத்தில் பணிபுரிந்து தனது இலக்ைக ேநாக்கி உைழத்து வருபவராக. குறிப்பிடப்பட்டுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 72,
+    "annotations": [
+      {
+        "target_entity": "விஜய் ேதவரெகாண்டா",
+        "opinion_by_target_entity": "தனது ெபயருக்கு முன்னால் எந்த அைடெமாழியும், ' ' ேதைவயில்ைல என்றும் ெபற்ேறார் ைவத்த விஜய் ேதவரெகாண்டா என்ற, ெபயேர தனக்கு ேபாதுமானது அதிேலேய ெபருைமயும் மகிழ்ச்சியும் இருப்பதாக. ெதரிவித்தார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபமிலி ஸ்டார்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "திைரப்படத்தின் டிெரய்லர் சமீபத்தில். ெவளியிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "அர்ஜுன் ெரட்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "வசூல் சாதைன நிகழ்த்திய திைரப்படமாக. குறிப்பிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 73,
+    "annotations": [
+      {
+        "target_entity": "4, அரண்மைன",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ". டிெரய்லர் நல்ல வரேவற்ைபப் ெபற்றுள்ளது மற்ற மூன்று பாகங்கைள விட இப்படம் இன்னும் அட்டகாசமாக இருக்கும் என்று. குஷ்பு ெதரிவித்துள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": ". சுந்தர் சி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அரண்மைன திைரப்படத்தின் மூன்று பாகங்களின், ெவற்றிக்கு முக்கிய காரணம் அவர்தான் என்றும் ரசிகர்கைள வித்தியாசமாக. மகிழ்விக்க எப்ேபாதும் ேயாசிப்பவர் என்றும் குஷ்பு பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "தமன்னா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ராஷிகண்ணாவுடன் சிறப்பாக ஒத்துைழப்பு. வழங்கியதாக குஷ்பு பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ராஷிகண்ணா",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "தமன்னாவுடன் சிறப்பாக ஒத்துைழப்பு வழங்கியதாக. குஷ்பு பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ஹிப்ஹாப் ஆதி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "திைரப்படத்திற்கு சிறப்பாக இைசயைமத்துள்ளார். என்று குஷ்பு பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 74,
+    "annotations": [
+      {
+        "target_entity": "பிரியாமணி",
+        "opinion_by_target_entity": "ெதன்னிந்திய மற்றும் வட இந்திய நடிைககள் என்ற. பாகுபாடு இருக்கக் கூடாது ெதன்னிந்திய நடிைககளும் இந்தி சரளமாக ேபச, முடியும் பல ெமாழிகளில் திறைமைய ெவளிப்படுத்த முடியும் நிறத்தின். அடிப்பைடயில் ேவறுபாடு பார்க்கக் கூடாது அைனவரும் இந்திய நடிகர். நடிைககேள என்று ெதரிவித்துள்ளார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "சில இந்தி இயக்குனர்கள்",
+        "opinion_by_target_entity": "ெதன்னிந்தியாவுக்கு ெதாடர்புைடய கதாபாத்திரம். என்பதால் உங்கைள ேதர்வு ெசய்துள்ேளாம் என்று ெதரிவித்துள்ளனர்",
+        "opinion_on_target_entity": "ெதன்னிந்திய நடிைககைள குறிப்பிட்ட வைக கதாபாத்திரங்களுக்கு மட்டுேம ேதர்வு ெசய்யும் மனநிைல இருப்பதாக. பிரியாமணி விமர்சித்துள்ளார்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெதன்னிந்திய நடிைககள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அவர்கள் அைனத்து ெமாழிகளிலும் திறைமைய, ெவளிப்படுத்துகின்றனர் இந்தி சரளமாக ேபச முடியும் வசனங்களில் சிறிய தவறுகள் இருந்தாலும் உணர்ச்சிகைள சிறப்பாக ெவளிப்படுத்துவார்கள் என்று. பிரியாமணி பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 75,
+    "annotations": [
+      {
+        "target_entity": "தில் ராஜு",
+        "opinion_by_target_entity": "' ' ேபமிலி ஸ்டார் நடுத்தர வர்க்க இைளஞரின், கைதைய ைமயமாகக் ெகாண்ட திைரப்படம் என்றும் விஜய் ேதவரெகாண்டா மற்றும் இயக்குநர் பரசுராம் இைணந்து மீண்டும் ஒரு ேமஜிக்ைக, நிகழ்த்தியுள்ளனர் என்றும் ரசிகர்கள் திைரயரங்கிற்கு வந்து ஆதரவு தர. ேவண்டும் என்றும் ெதரிவித்துள்ளார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "விஜய் ேதவரெகாண்டா",
+        "opinion_by_target_entity": "' ' ' ' ேபமிலி ஸ்டார் திைரப்படம் கீதா ேகாவிந்தம் படத்ைத விட தன்ைன உயர்ந்த இடத்திற்கு ெகாண்டு ெசல்லும் என, நம்புவதாகவும் தமிழ் ரசிகர்களின் ஆதரவு மீதும் நம்பிக்ைக இருப்பதாகவும். மிருனாள் தாக்கூர் சிறப்பாக நடித்துள்ளதாகவும் ெதரிவித்துள்ளார்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேபமிலி ஸ்டார்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "நடுத்தர வர்க்க இைளஞரின் வாழ்க்ைகைய. ைமயமாகக் ெகாண்ட திைரப்படமாக உருவாகியுள்ளது பாடல்கள் ஏற்கனேவ. ' ெபரும் ெவற்றிைய ெபற்றுள்ளன இந்த படம் முந்ைதய ெவற்றிப்படமான கீதா ' ேகாவிந்தம் படத்ைத விட உயர்ந்த ெவற்றிைய ெபறும் என நம்பிக்ைக. ெதரிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "மிருனாள் தாக்கூர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "அற்புதமான ஒத்துைழப்ைப வழங்கிய சக நடிைக, என்றும் தனது கதாபாத்திரத்தில் திறைமயாக நடித்து நடிப்பு முத்திைரைய. பதித்துள்ளார் என்றும் விஜய் ேதவரெகாண்டா பாராட்டியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      }
+    ]
+  },
+  {
+    "article_id": 76,
+    "annotations": [
+      {
+        "target_entity": "ஹல்லா ேதாமஸ் ேடாட்டிர்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஐஸ்லாந்து அதிபர் ேதர்தலில் ெவற்றி ெபற்று. நாட்டின் இரண்டாவது ெபண் அதிபராக பதவிேயற்க உள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ஐஸ்லாந்து அதிபர் ேதர்தல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஹல்லா ேதாமஸ் ேடாட்டிர் அதிக வாக்குகள் ெபற்று. ெவற்றி ெபற்றதாக அதிகாரப்பூர்வமாக அறிவிக்கப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 77,
+    "annotations": [
+      {
+        "target_entity": "தீபு",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "காருக்குள் கழுத்து அறுக்கப்பட்ட நிைலயில் ெகாைல. ெசய்யப்பட்ட ெதாழிலதிபராக குறிப்பிடப்பட்டுள்ளார்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "களியக்காவிைள ேபாலீசார்",
+        "opinion_by_target_entity": "பணம் ெகாள்ைளயடிக்கும் ேநாக்கத்தில் ெகாைல நடந்ததா அல்லது ெதாழில் ேபாட்டி காரணமா என்பைத பல்ேவறு ேகாணங்களில். விசாரித்து வருவதாக ெதரிவித்துள்ளனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "ேகரள ேபாலீசார்",
+        "opinion_by_target_entity": "தீபு ேகரளாைவ ேசர்ந்தவர் என்பதால் வழக்ைக. உன்னிப்பாக கவனித்து வருகின்றனர்",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      }
+    ]
+  },
+  {
+    "article_id": 78,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "தங்கத்தின் விைல கடந்த ேம மாதத்தில் கடுைமயாக.55,160 உயர்ந்து சவரன் ரூ ஆயிரத்ைத கடந்த நிைலயில் தற்ேபாது சவரனுக்கு ரூ.54,280-. குைறந்து ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "30 ெவள்ளி விைல கிராமுக்கு காசுகள் குைறந்து.99.70-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 79,
+    "annotations": [
+      {
+        "target_entity": "மத்திய வர்த்தக அைமச்சகம்",
+        "opinion_by_target_entity": "என்ஜினயீ ரிங் ெபாருட்கள் மின்னணு ெபாருட்கள், மருந்து ெபாருட்கள் காபி இயற்ைக மற்றும் ெசயற்ைக ரசாயனங்களின், ஏற்றுமதி அதிகரித்ததால் கடந்த ஆண்டின் ஜூன் மாதத்துடன் ஒப்பிடுைகயில் 2.56 வணிக ெபாருட்கள் ஏற்றுமதி சதவதீ ம் உயர்ந்துள்ளது என்று. ெதரிவித்துள்ளது",
+        "opinion_on_target_entity": "",
+        "polarity_towards_target_entity": null,
+        "intensity": null
+      },
+      {
+        "target_entity": "இந்தியாவின் வணிக ெபாருட்கள் ஏற்றுமதி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "கடந்த ஆண்டின் இேத மாதத்துடன் ஒப்பிடுைகயில் 2.56. சதவதீ ம் அதிகரித்துள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 80,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இரண்டு நாட்கள் சரிவுக்கு பிறகு இன்று மீண்டும்,54,640-.6,830- விைல உயர்ந்து சவரன் ரூ க்கும் கிராம் ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "20 ெவள்ளி விைல கிராமுக்கு காசுகள் குைறந்து.99.50-. ரூ க்கும் விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 81,
+    "annotations": [
+      {
+        "target_entity": "இந்திய பங்குச்சந்ைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவளிநாட்டு முதலீடுகள் அதிகரித்ததன் காரணமாக. நாளுக்கு நாள் புதிய உச்சத்ைத எட்டியுள்ளது எனினும் மத்திய பட்ெஜட்டுக்கு பிறகு முதலீட்டாளர்கள் பங்குகைள விற்பைன ெசய்யக்கூடும் என்பதால் சந்ைத. சரிைவ சந்திக்கலாம் என எதிர்பார்க்கப்படுகிறது",
+        "polarity_towards_target_entity": "Mixed",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "(FII), அந்நிய நிறுவன முதலீட்டாளர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இந்திய பங்குகளில் அதிக முதலீடு ெசய்து,2,684.78. வருவதுடன் ரூ ேகாடி மதிப்பிலான பங்குகைள வாங்கியுள்ளனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ெசக்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "80,898.30 வர்த்தக ேநரத்தில் என்ற புதிய உச்சத்ைத, 80,716.55. எட்டி புள்ளிகளில் நிைறவைடந்தது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "50, நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "24,661.25, 24,613 என்ற புதிய உச்சத்ைத எட்டி. புள்ளிகளில் நிைறவைடந்தது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேபங்க் நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "59.10 52,396 வர்த்தக இறுதியில் புள்ளிகள் சரிந்து. புள்ளிகளில் நிைறவைடந்தது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 82,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "தங்கத்தின் விைல ெதாடர்ந்து உயர்ந்து இன்று.720.55,360-,90 சவரனுக்கு ரூ அதிகரித்து ரூ க்கும் கிராமுக்கு ரூ உயர்ந்து.6,920-. ரூ க்கும் விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".1 ெவள்ளி விைல கிராமுக்கு ரூ உயர்ந்து.100.50-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 83,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".55,360-, ேநற்று ரூ க்கு உயர்ந்த நிைலயில் இன்று.120.55,240-. சவரனுக்கு ரூ குைறந்து ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".1.30 ெவள்ளி விைல கிராமுக்கு ரூ குைறந்து.99.20-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 84,
+    "annotations": [
+      {
+        "target_entity": "ெபட்ேரால்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "124- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.100.75- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "டீசல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "124- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.92.34- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 85,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".240 தங்கத்தின் விைல இன்று சவரனுக்கு ரூ குைறந்து.55,000-,30.6,875- ரூ க்கும் கிராமுக்கு ரூ குைறந்து ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".1.45 ெவள்ளி விைல கிராமுக்கு ரூ குைறந்து.97.75-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 86,
+    "annotations": [
+      {
+        "target_entity": "ெபட்ேரால்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "125- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.100.75- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "டீசல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "125- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.92.34- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 87,
+    "annotations": [
+      {
+        "target_entity": "இந்திய பங்குச்சந்ைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவளிநாட்டு முதலீடுகள் அதிகரித்ததன் காரணமாக. ெதாடர்ந்து புதிய உச்சத்ைத எட்டியுள்ளது இதனால் முதலீட்டாளர்கள். மகிழ்ச்சியைடந்துள்ளனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "187.85 24,800.85 புள்ளிகள் உயர்ந்து புள்ளிகளில். நிைறவைடந்து புதிய உச்சத்ைத எட்டியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ெசக்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "626.91 81,343.46 புள்ளிகள் உயர்ந்து புள்ளிகளில். நிைறவைடந்துள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேபங்க் நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "223.90 52,620.70 புள்ளிகள் உயர்ந்து புள்ளிகளில். நிைறவைடந்துள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 88,
+    "annotations": [
+      {
+        "target_entity": "ெபட்ேரால்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "126- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.100.75- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "டீசல்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "126- ெசன்ைனயில் ெதாடர்ந்து வது நாளாக.92.34- விைலயில் எந்த மாற்றமும் இல்லாமல் லிட்டருக்கு ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 89,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".320 தங்கத்தின் விைல இன்று சவரனுக்கு ரூ குைறந்து.54,680-,40.6,835- ரூ க்கும் கிராமுக்கு ரூ குைறந்து ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".1.75.96- ெவள்ளி விைல கிராமுக்கு ரூ குைறந்து ரூ க்கு. விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 90,
+    "annotations": [
+      {
+        "target_entity": "மத்திய பட்ெஜட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "வருமான வரி விலக்கு வரம்பு உயர்வு வரி வரம்புகளில் மாற்றம் மற்றும் ெராக்க விலக்கு அதிகரிப்பு ேபான்ற நீண்ட நாள் ேகாரிக்ைககைள இந்த பட்ெஜட் நிைறேவற்றும் என்ற எதிர்பார்ப்பு. அதிகரித்துள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "வருமான வரி முைற",
+        "opinion_by_target_entity": "/, மக்கள் வருமான வரி ெசலுத்துேவார்",
+        "opinion_on_target_entity": "வரி விலக்கு வரம்ைப உயர்த்த ேவண்டும் குைறந்த, வரி விகிதங்களுக்கான வருமான வரம்ைப அதிகரிக்க ேவண்டும் ெராக்க.50,000-.1 விலக்ைக ரூ இல் இருந்து ரூ லட்சமாக உயர்த்த ேவண்டும் என்ற. ேகாரிக்ைககள் முன்ைவக்கப்பட்டுள்ளன",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 91,
+    "annotations": [
+      {
+        "target_entity": "முேகஷ் அம்பானி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஆசியாவின் மிகப்ெபரிய பணக்காரர்களில் ஒருவராக, இருந்து தனது மகன் திருமணத்ைத உலகம் வியக்கும் வைகயில். பிரம்மாண்டமாக நடத்தியுள்ளார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "அம்பானி குடும்ப ஊழியர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ஊழியர்களுக்கு கணிசமான சம்பளமும் பல்ேவறு. வசதிகளும் வழங்கப்படுகின்றன குறிப்பாக கார் டிைரவர்களுக்கு உயர்ந்த. சம்பளமும் சிறப்பு பயிற்சியும் வழங்கப்படுகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "அம்பானி குடும்ப கார் டிைரவர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".2, மாதம் சுமார் ரூ லட்சம் சம்பளம் ெபறுவதுடன். பாதுகாப்பாக வாகனம் ஓட்ட சிறப்பு பயிற்சி ெபற்றவர்களாக உள்ளனர்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 92,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".80 தங்கத்தின் விைல இன்று சவரனுக்கு ரூ குைறந்து.54,600-,10.6,825- ரூ க்கும் கிராமுக்கு ரூ குைறந்து ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவள்ளி விைல எவ்வித மாற்றமின்றி கிராமுக்கு.96-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 93,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".80 தங்கத்தின் விைல இன்று சவரனுக்கு ரூ குைறந்து.54,600-,10.6,825- ரூ க்கும் கிராமுக்கு ரூ குைறந்து ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "ெவள்ளி விைல எவ்வித மாற்றமின்றி கிராமுக்கு.96-. ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 94,
+    "annotations": [
+      {
+        "target_entity": "இந்திய பங்குச்சந்ைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மத்திய பட்ெஜட் தாக்கல் பங்குச்சந்ைதயில். குறிப்பிடத்தக்க தாக்கத்ைத ஏற்படுத்தலாம் காைல ேநரத்தில் ஏற்றம் காணலாம், என்றாலும் பட்ெஜட்டுக்குப் பிறகு சந்ைத வழ்ீ ச்சிையயும் சந்திக்கக்கூடும். என்பதால் கவனத்துடன் வர்த்தகம் ெசய்ய ேவண்டுெமன எதிர்பார்க்கப்படுகிறது",
+        "polarity_towards_target_entity": "Mixed",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "2024-25, மத்திய பட்ெஜட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இந்திய பங்குச்சந்ைதயின் ேபாக்ைக தீர்மானிக்கும். முக்கிய நிகழ்வாக எதிர்பார்க்கப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "50, நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "24,509, புள்ளிகளில் நிைறவைடந்த நிைலயில். பட்ெஜட்டுக்கு முன் ஏற்றம் காணும் என்ற எதிர்பார்ப்பு உள்ளது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ெசன்ெசக்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "80,050, புள்ளிகளில் நிைறவைடந்த நிைலயில். பட்ெஜட்டின் அறிவிப்புகளுக்கு ஏற்ப அதன் ேபாக்கில் மாற்றம் ஏற்படலாம்",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 95,
+    "annotations": [
+      {
+        "target_entity": "இந்திய ெபாருளாதாரம்",
+        "opinion_by_target_entity": "தைலைமப் ெபாருளாதார ஆேலாசகர் ஆனந்த, நாேகஸ்வரன்",
+        "opinion_on_target_entity": "இந்திய ெபாருளாதாரம் வலுவான நிைலயில். உள்ளது அன்னிய ேநரடி முதலீடு தனியார் முதலீடு மற்றும் ெதாழில் வளர்ச்சி. அதிகரிக்கும் வாய்ப்பு உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "பணவக்ீ கம்",
+        "opinion_by_target_entity": "தைலைமப் ெபாருளாதார ஆேலாசகர் ஆனந்த, நாேகஸ்வரன்",
+        "opinion_on_target_entity": "விைலவாசி உயர்ைவ குறிக்கும் பணவக்ீ கம். கட்டுக்குள் உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "(FDI), அன்னிய ேநரடி முதலீடு",
+        "opinion_by_target_entity": "தைலைமப் ெபாருளாதார ஆேலாசகர் ஆனந்த, நாேகஸ்வரன்",
+        "opinion_on_target_entity": "அன்னிய ேநரடி முதலீட்ைட அதிகரிக்க மத்திய அரசு. நடவடிக்ைக எடுத்து வருகிறது எதிர்காலத்தில் ேமலும் அதிகரிக்கும் வாய்ப்பு. உள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ேவளாண்ைமத்துைற",
+        "opinion_by_target_entity": "தைலைமப் ெபாருளாதார ஆேலாசகர் ஆனந்த, நாேகஸ்வரன்",
+        "opinion_on_target_entity": "நடப்பு நிதியாண்டில் ேவளாண்ைமத்துைற சிறப்பான. வளர்ச்சி அைடயும் என எதிர்பார்க்கப்படுகிறது இருப்பினும் பருவமைழயால். ேவளாண் உற்பத்தி பாதிக்கப்படும் சூழலும் உள்ளது",
+        "polarity_towards_target_entity": "Mixed",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 96,
+    "annotations": [
+      {
+        "target_entity": "2024-25, மத்திய பட்ெஜட்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "தங்கம் ெவள்ளி மற்றும் பிளாட்டினத்தின் இறக்குமதி. வரிைய குைறக்கும் அறிவிப்பு ெவளியிடப்பட்டுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இறக்குமதி வரி குைறக்கப்பட்டதன் எதிெராலியாக.2,200.52,400- தங்கம் விைல சவரனுக்கு ரூ குைறந்து ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "இறக்குமதி வரி குைறக்கப்பட்டதன் எதிெராலியாக.3.50.92.50- ெவள்ளி விைல கிராமுக்கு ரூ குைறந்து ரூ க்கு விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 97,
+    "annotations": [
+      {
+        "target_entity": "வணிகர்கள்",
+        "opinion_by_target_entity": "-., முதல் அைமச்சர் மு க ஸ்டாலின்",
+        "opinion_on_target_entity": "வணிகர்கள் வர்த்தக மனப்பான்ைமயுடன் மட்டுமல்லாமல் ேசைவ உள்ளத்துடனும் ெசயல்பட ேவண்டும் என்று. வலியுறுத்தினார்",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "தமிழ்நாடு அரசு",
+        "opinion_by_target_entity": "-., முதல் அைமச்சர் மு க ஸ்டாலின்",
+        "opinion_on_target_entity": ".3.29, வணிகர்களின் நலனுக்காக ரூ ேகாடி நிதி உரிமப், புதுப்பிப்பு எளிைம கைட குத்தைக கால நீட்டிப்பு நல வாரிய உதவித்ெதாைக. உயர்வு உள்ளிட்ட பல்ேவறு நலத்திட்டங்கைள ெசயல்படுத்தியுள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "வணிகர் நல வாரியம்",
+        "opinion_by_target_entity": "-., முதல் அைமச்சர் மு க ஸ்டாலின்",
+        "opinion_on_target_entity": ".1 உறுப்பினர்கள் உயிரிழந்தால் வழங்கப்படும் நிதி ரூ.3. லட்சத்திலிருந்து ரூ லட்சமாக உயர்த்தப்பட்டுள்ளது ேமலும் உறுப்பினர். எண்ணிக்ைகயும் அதிகரித்துள்ளது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Medium"
+      }
+    ]
+  },
+  {
+    "article_id": 98,
+    "annotations": [
+      {
+        "target_entity": "22, ேகரட் ஆபரணத் தங்கம்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மத்திய பட்ெஜட்டில் இறக்குமதி வரி.480 குைறக்கப்பட்டதன் எதிெராலியாக தங்கம் விைல இன்று சவரனுக்கு ரூ.51,920-,60.6,490- குைறந்து ரூ க்கும் கிராமுக்கு ரூ குைறந்து ரூ க்கும் விற்பைன. ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெவள்ளி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மத்திய பட்ெஜட்டின் எதிெராலியாக ெவள்ளி விைல 50.92-. கிராமுக்கு காசுகள் குைறந்து ரூ க்கு விற்பைன ெசய்யப்படுகிறது",
+        "polarity_towards_target_entity": "Neutral",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 99,
+    "annotations": [
+      {
+        "target_entity": "இந்திய பங்குச்சந்ைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "மத்திய பட்ெஜட்டுக்கு பிறகு பங்குச்சந்ைத,, வழ்ீ ச்சியைடந்தாலும் பின்னர் சரிவிலிருந்து மீண்டு வருகிறது",
+        "polarity_towards_target_entity": "Mixed",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "ெசன்ெசக்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "70 80,350 புள்ளிகள் சரிவுடன் புள்ளிகளில். வர்த்தகமாகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "50, நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "24,450. சிறிய சரிவுடன் புள்ளிகளில் வர்த்தகமாகிறது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Low"
+      },
+      {
+        "target_entity": "ேபங்க் நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "30 51,813 புள்ளிகள் உயர்ந்து புள்ளிகளில். வர்த்தகமாகிறது",
+        "polarity_towards_target_entity": "Positive",
+        "intensity": "Low"
+      }
+    ]
+  },
+  {
+    "article_id": 100,
+    "annotations": [
+      {
+        "target_entity": "இந்திய பங்குச்சந்ைத",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "பத்திர பரிவர்த்தைன வரி மற்றும் குறுகிய கால மூலதன ஆதாய வரி உயர்வு காரணமாக ெதாடர்ந்து நான்காவது நாளாக. பங்குச்சந்ைதகள் சரிைவ சந்தித்தன",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "High"
+      },
+      {
+        "target_entity": "ெசன்ெசக்ஸ்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "280.16 80,148.88 புள்ளிகள் சரிந்து புள்ளிகளில். நிைலெபற்றது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "நிப்டி",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": "65.55 24,413.50 புள்ளிகள் சரிந்து புள்ளிகளில். வர்த்தகமானது",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      },
+      {
+        "target_entity": "(FII), அந்நிய நிறுவன முதலீட்டாளர்கள்",
+        "opinion_by_target_entity": "",
+        "opinion_on_target_entity": ".2,975.31 ரூ ேகாடி மதிப்பிலான பங்குகைள விற்பைன. ெசய்துள்ளனர்",
+        "polarity_towards_target_entity": "Negative",
+        "intensity": "Medium"
+      }
+    ]
+  }
+]
