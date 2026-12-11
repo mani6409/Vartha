@@ -13,7 +13,11 @@ def get_category(url):
     if '/cinema' in path: return 'Entertainment'
     if '/sports' in path: return 'Sports'
     if '/business' in path: return 'Finance'
-    if '/news/' in path: return 'Politics' 
+    # Daily Thanthi has no politics section: /news/ is general news
+    # (Tamil Nadu, India, breaking, features), plus world and weather.
+    if '/news/world/' in path: return 'World'
+    if '/news/weather/' in path: return 'Weather'
+    if '/news/' in path: return 'News'
     return None
 
 
